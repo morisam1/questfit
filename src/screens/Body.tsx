@@ -23,15 +23,15 @@ export function Body() {
 
   return (
     <>
-      <header class="hero" style={{ paddingBottom: 14 }}>
+      <header class="page-head">
         <h1 class="h1">{t('body.title', p.name)}</h1>
-        <p class="small muted" style={{ margin: '6px 0 0' }}>{t('body.sub', p.age, p.heightCm, fmt(p.weightKg, p.weightKg % 1 ? 1 : 0))}</p>
+        <p class="small muted">{t('body.sub', p.age, p.heightCm, fmt(p.weightKg, p.weightKg % 1 ? 1 : 0))}</p>
       </header>
 
       <Results p={p} />
 
       <section class="section">
-        <div class="section-head"><h2 class="h3">{t('hist.title')}</h2><span class="small muted">{t('hist.unit')}</span></div>
+        <div class="section-head"><h2 class="h3">{t('hist.title')}</h2><span class="count">{t('hist.unit')}</span></div>
         <div class="chart" role="img" aria-label={t('hist.aria')}>
           {hist.map((h) => (
             <div key={h.k} class={`col ${h.xp === 0 ? 'zero' : ''} ${h.k === today.value ? 'today' : ''}`} title={`${h.k}: ${h.xp} XP`}>
@@ -40,8 +40,8 @@ export function Body() {
             </div>
           ))}
         </div>
-        <div class="stats" style={{ marginTop: 10 }}>
-          <div class="stat"><div class="k">{t('stat.level')}</div><div class="v">{level.value.n}</div><div class="s">{t('stat.totalXp', fmt(totalXp.value))}</div></div>
+        <div class="stats">
+          <div class="stat accent"><div class="k">{t('stat.level')}</div><div class="v">{level.value.n}</div><div class="s">{t('stat.totalXp', fmt(totalXp.value))}</div></div>
           <div class="stat"><div class="k">{t('stat.activeDays')}</div><div class="v">{daysActive}</div><div class="s">{t('stat.streak', streak.value)}</div></div>
         </div>
       </section>
@@ -52,7 +52,7 @@ export function Body() {
       </section>
 
       <section class="section">
-        <div class="section-head"><h2 class="h3">{t('appearance')}</h2><span class="small muted">{t('appearance.hint')}</span></div>
+        <div class="section-head"><h2 class="h3">{t('appearance')}</h2><span class="count">{t('appearance.hint')}</span></div>
         <div class="seg three" role="radiogroup" aria-label={t('appearance')}>
           {(['system', 'light', 'dark'] as ThemePref[]).map((v) => (
             <button key={v} role="radio" aria-checked={themePref.value === v} class={themePref.value === v ? 'on' : ''}
@@ -63,11 +63,11 @@ export function Body() {
 
       <section class="section">
         <div class="list">
-          <button onClick={() => (editing.value = true)}>{t('edit.cta')}<span class="muted small">{t('edit.hint')}</span></button>
-          <button onClick={download}>{t('export.cta')}<span class="muted small">{t('export.hint')}</span></button>
+          <button onClick={() => (editing.value = true)}><span>{t('edit.cta')}</span><span class="hint">{t('edit.hint')}</span></button>
+          <button onClick={download}><span>{t('export.cta')}</span><span class="hint">{t('export.hint')}</span></button>
           {!confirm
-            ? <button class="danger" onClick={() => setConfirm(true)}>{t('reset.cta')}</button>
-            : <button class="danger" onClick={() => { resetAll(); setConfirm(false); }}>{t('reset.confirm')}</button>}
+            ? <button class="danger" onClick={() => setConfirm(true)}><span>{t('reset.cta')}</span></button>
+            : <button class="danger" onClick={() => { resetAll(); setConfirm(false); }}><span>{t('reset.confirm')}</span></button>}
         </div>
         <p class="fine">{t('body.footer')}</p>
       </section>

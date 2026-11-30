@@ -4,6 +4,7 @@ A personal, fully offline PWA that turns a short setup wizard (age, height, weig
 into a weekly training plan plus daily quests with XP, levels, streaks and boosts.
 
 - **Stack:** Preact + @preact/signals, Vite, vite-plugin-pwa (Workbox). No UI or icon libraries.
+- **Design:** "quest log" HUD. Chakra Petch for display and numbers, Barlow for body text (both bundled). Difficulty shows as rarity (common, rare, epic), gold marks XP and main actions. All tokens and the spacing scale are at the top of `src/styles.css`.
 - **Data:** 259 exercises picked from [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (public domain),
   each with short, rewritten steps in English and Brazilian Portuguese. Photos are small WebP files in `public/ex/`.
 - **Languages:** English and Português (Brasil). Picked from the phone's language on first launch; switch on the

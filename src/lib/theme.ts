@@ -2,7 +2,7 @@ import { effect, signal } from '@preact/signals';
 
 export type ThemePref = 'system' | 'light' | 'dark';
 const KEY = 'questfit.theme';
-const COLORS = { light: '#EEF0F3', dark: '#12151F' };
+const COLORS = { light: '#ECEAF6', dark: '#120F24' };
 
 function read(): ThemePref {
   try {

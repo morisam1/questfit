@@ -15,7 +15,7 @@ const DEFAULT: Profile = {
 
 function Option(props: { on: boolean; onClick: () => void; title: string; hint?: string; icon?: ComponentChildren }) {
   return (
-    <button class={`option ${props.on ? 'on' : ''}`} onClick={props.onClick} aria-pressed={props.on}>
+    <button class={`option ${props.on ? 'on brackets' : ''}`} onClick={props.onClick} aria-pressed={props.on}>
       {props.icon != null && <span class="o-icon">{props.on ? <Icon.check /> : props.icon}</span>}
       <span>
         <div class="o-title">{props.title}</div>
@@ -33,7 +33,7 @@ function NumberField(p: { value: number; min: number; max: number; step: number;
       <div class="nf-row">
         <button class="nf-btn" onClick={() => set(p.value - p.step)} aria-label={t('decrease', p.label)}>−</button>
         <div class="nf-val" aria-live="polite">
-          <span class="big-num">{fmt(p.value, p.step < 1 ? 1 : 0)}</span>
+          <span class="big">{fmt(p.value, p.step < 1 ? 1 : 0)}</span>
           <span class="unit">{p.unit}</span>
         </div>
         <button class="nf-btn" onClick={() => set(p.value + p.step)} aria-label={t('increase', p.label)}>+</button>
@@ -109,9 +109,9 @@ export function Wizard() {
       body: (
         <>
           <div class="collage" aria-hidden="true">
-            <div><ExImg id="Dumbbell_Shoulder_Press" /><span class="tag"><Icon.check /> {t('wiz.collage.press')}</span></div>
-            <div><ExImg id="Trail_Running_Walking" /><span class="tag"><Icon.check /> {t('wiz.collage.walk')}</span></div>
-            <div><ExImg id="Cat_Stretch" /><span class="tag"><Icon.check /> {t('wiz.collage.stretch')}</span></div>
+            <div class="r-epic"><ExImg id="Dumbbell_Shoulder_Press" /><span class="rarity">{t('wiz.collage.press')}</span></div>
+            <div class="r-rare"><ExImg id="Trail_Running_Walking" /><span class="rarity">{t('wiz.collage.walk')}</span></div>
+            <div class="r-common"><ExImg id="Cat_Stretch" /><span class="rarity">{t('wiz.collage.stretch')}</span></div>
           </div>
           <div class="label">{t('wiz.name.label')}</div>
           <input class="text-input" placeholder={t('wiz.name.placeholder')} value={p.name} maxLength={24}
@@ -187,7 +187,7 @@ export function Wizard() {
                 onClick={() => up({ days: toggle(p.days, i).sort() })}>{dayName(i, 'narrow').toUpperCase()}</button>
             ))}
           </div>
-          <p class="small muted" style={{ marginTop: 10 }}>{p.days.length < 2 ? t('wiz.days.min') : t('wiz.days.count', p.days.length)}</p>
+          <p class="hint-line">{p.days.length < 2 ? t('wiz.days.min') : t('wiz.days.count', p.days.length)}</p>
           <div class="label">{t('wiz.minutes')}</div>
           <div class="seg">
             {([15, 30, 45, 60] as const).map((m) => (
@@ -226,17 +226,17 @@ export function Wizard() {
     <div class="app wiz">
       <div class="wiz-top">
         {(step > 0 || profile.value) && (
-          <button class="wiz-back" onClick={back} aria-label={canCancel ? t('cancel') : t('back')}>
+          <button class="icon-btn" onClick={back} aria-label={canCancel ? t('cancel') : t('back')}>
             {canCancel ? <Icon.close /> : <Icon.back />}
           </button>
         )}
         {step > 0
-          ? <div class="wiz-progress"><i style={{ width: `${(step / (steps.length - 1)) * 100}%` }} /></div>
+          ? <div class="pips" aria-hidden="true">{steps.slice(1).map((_, i) => <i key={i} class={i < step ? 'on' : ''} />)}</div>
           : <div style={{ marginLeft: 'auto' }}><LangSwitch compact /></div>}
       </div>
       <div class="wiz-body" key={step}>
         <h1 class="wiz-q">{cur.q}</h1>
-        {cur.hint ? <p class="wiz-hint">{cur.hint}</p> : <div style={{ height: 18 }} />}
+        {cur.hint ? <p class="wiz-hint">{cur.hint}</p> : <div class="wiz-gap" />}
         {cur.body}
       </div>
       <div class="wiz-foot">

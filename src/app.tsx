@@ -26,13 +26,15 @@ export function App() {
         {tab.value === 'body' && <Body />}
       </main>
       {!sessionDate.value && (
-        <nav class="tabs">
-          {TABS.map(([k, I]) => (
-            <button key={k} class={`tab ${tab.value === k ? 'on' : ''}`} aria-current={tab.value === k ? 'page' : undefined}
-              onClick={() => { tab.value = k; scrollTo(0, 0); }}>
-              <I />{t(`tab.${k}`)}
-            </button>
-          ))}
+        <nav class="dock-nav">
+          <div class="dock-inner-nav">
+            {TABS.map(([k, I]) => (
+              <button key={k} class={`tab ${tab.value === k ? 'on' : ''}`} aria-current={tab.value === k ? 'page' : undefined}
+                onClick={() => { tab.value = k; scrollTo(0, 0); }}>
+                <I />{t(`tab.${k}`)}
+              </button>
+            ))}
+          </div>
         </nav>
       )}
       {sessionDate.value && <Session k={sessionDate.value} />}
