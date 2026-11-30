@@ -19,6 +19,12 @@ npm run preview    # serve dist/ to test the service worker
 
 To install on iPhone, serve `dist/` over **HTTPS**, open it in Safari, then choose Share › Add to Home Screen.
 
+## Deploy (GitHub Pages)
+
+Every push to `main` builds and deploys through `.github/workflows/pages.yml`.
+One-time setup: repo **Settings › Pages › Build and deployment › Source: GitHub Actions**.
+The app is then live at `https://morisam1.github.io/questfit/`.
+
 ## Deploy (Docker)
 
 ```bash
