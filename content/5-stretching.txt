@@ -1,0 +1,563 @@
+@ Hamstring Stretch
+en: Lying hamstring stretch
+- Lie on your back with both legs straight.
+- Lift one leg and hold it behind the thigh or calf.
+- Pull it gently toward you until you feel a stretch.
+- Hold, then switch legs.
+pt: Alongamento de posterior deitado
+- Deite de costas com as duas pernas esticadas.
+- Suba uma perna e segure atrás da coxa ou da panturrilha.
+- Puxe devagar até sentir alongar.
+- Segure e depois troque de perna.
+
+@ Seated Floor Hamstring Stretch
+en: Seated hamstring stretch
+- Sit with your legs straight out in front.
+- Sit tall, then hinge forward from your hips.
+- Reach toward your toes until you feel a stretch.
+- Hold and breathe. Don't bounce.
+pt: Alongamento de posterior sentado
+- Sente com as pernas esticadas à frente.
+- Fique ereto e incline o tronco a partir do quadril.
+- Leve as mãos em direção aos pés até sentir alongar.
+- Segure respirando. Não faça movimentos de balanço.
+
+@ 90/90 Hamstring
+en: 90/90 hamstring stretch
+- Lie on your back and hold one thigh with your hip and knee bent at 90°.
+- Slowly straighten that knee toward the ceiling.
+- Stop where you feel a stretch, then bend it again.
+- Repeat a few times, then switch legs.
+pt: Alongamento de posterior 90/90
+- Deite de costas e segure uma coxa com quadril e joelho a 90°.
+- Estique devagar o joelho em direção ao teto.
+- Pare onde sentir alongar e dobre de novo.
+- Repita algumas vezes e troque de perna.
+
+@ Child's Pose
+en: Child's pose
+- Kneel and sit back on your heels.
+- Fold forward and reach your arms out in front on the floor.
+- Rest your forehead on the floor.
+- Breathe slowly into your back.
+pt: Postura da criança
+- Ajoelhe e sente sobre os calcanhares.
+- Incline o tronco à frente e estique os braços no chão.
+- Apoie a testa no chão.
+- Respire devagar, sentindo as costas.
+
+@ Cat Stretch
+en: Cat-cow
+- Start on your hands and knees.
+- Round your back up toward the ceiling and tuck your chin.
+- Then let your stomach drop and lift your chest.
+- Move slowly between the two with your breath.
+pt: Gato e vaca
+- Fique de quatro apoios.
+- Arredonde as costas para cima e abaixe o queixo.
+- Depois solte a barriga e erga o peito.
+- Alterne devagar, seguindo a respiração.
+
+@ Kneeling Hip Flexor
+en: Kneeling hip flexor stretch
+- Kneel on one knee with the other foot in front.
+- Tuck your hips under slightly.
+- Shift forward until you feel a stretch at the front of the back hip.
+- Hold, then switch sides.
+pt: Alongamento do flexor do quadril ajoelhado
+- Ajoelhe com um joelho no chão e o outro pé à frente.
+- Encaixe um pouco o quadril.
+- Leve o corpo à frente até sentir alongar a frente do quadril de trás.
+- Segure e troque de lado.
+
+@ Standing Hip Flexors
+en: Standing hip flexor stretch
+- Stand in a long stride, back heel up.
+- Bend your front knee and tuck your hips under.
+- Feel the stretch at the front of the back hip.
+- Hold, then switch sides.
+pt: Alongamento do flexor do quadril em pé
+- Fique com uma perna à frente e a outra atrás, calcanhar de trás erguido.
+- Dobre o joelho da frente e encaixe o quadril.
+- Sinta alongar a frente do quadril de trás.
+- Segure e troque de lado.
+
+@ Runner's Stretch
+en: Runner's lunge stretch
+- Step into a deep lunge with your hands on the floor.
+- Lower your back knee to the floor.
+- Let your hips sink forward.
+- Hold, then switch sides.
+pt: Alongamento do corredor
+- Dê um passo à frente num afundo profundo, mãos no chão.
+- Apoie o joelho de trás no chão.
+- Deixe o quadril descer à frente.
+- Segure e troque de lado.
+
+@ Calf Stretch Hands Against Wall
+en: Wall calf stretch
+- Stand facing a wall with your hands on it.
+- Step one foot back, heel down, leg straight.
+- Lean into the wall until you feel your calf stretch.
+- Hold, then switch legs.
+pt: Alongamento de panturrilha na parede
+- Fique de frente para a parede, com as mãos apoiadas.
+- Leve um pé para trás, com o calcanhar no chão e a perna esticada.
+- Incline o corpo até sentir a panturrilha alongar.
+- Segure e troque de perna.
+
+@ Standing Gastrocnemius Calf Stretch
+en: Step calf stretch
+- Stand with the ball of one foot on a step.
+- Let that heel drop below the step.
+- Keep the leg straight.
+- Hold, then switch legs.
+pt: Alongamento de panturrilha no degrau
+- Fique com a ponta de um pé no degrau.
+- Deixe o calcanhar descer abaixo do degrau.
+- Mantenha a perna esticada.
+- Segure e troque de perna.
+
+@ Dynamic Chest Stretch
+en: Arm swings
+- Stand with your arms straight out in front.
+- Swing them open wide, as far back as is comfortable.
+- Swing them back together in front.
+- Repeat at an easy pace.
+pt: Abertura dinâmica de braços
+- Fique em pé com os braços esticados à frente.
+- Abra os braços para trás, até onde for confortável.
+- Feche de volta à frente.
+- Repita em ritmo tranquilo.
+
+@ Elbows Back
+en: Elbows-back chest stretch
+- Stand tall with your hands on your lower back.
+- Point your fingers down.
+- Gently pull your elbows back toward each other.
+- Hold and breathe.
+pt: Alongamento de peito com cotovelos para trás
+- Fique ereto com as mãos na lombar.
+- Aponte os dedos para baixo.
+- Leve os cotovelos para trás, aproximando um do outro.
+- Segure respirando.
+
+@ One Arm Against Wall
+en: Wall lat stretch
+- Stand beside a wall or door frame.
+- Place your bent arm on it above your head.
+- Lean your body away until you feel the side of your back stretch.
+- Hold, then switch sides.
+pt: Alongamento de dorsal na parede
+- Fique ao lado de uma parede ou batente.
+- Apoie o braço dobrado acima da cabeça.
+- Incline o corpo até sentir a lateral das costas alongar.
+- Segure e troque de lado.
+
+@ Shoulder Stretch
+en: Cross-body shoulder stretch
+- Bring one arm straight across your chest.
+- Hold it above the elbow with the other hand.
+- Pull it gently toward you.
+- Hold, then switch arms.
+pt: Alongamento de ombro cruzado
+- Leve um braço esticado à frente do peito.
+- Segure acima do cotovelo com a outra mão.
+- Puxe devagar em sua direção.
+- Segure e troque de braço.
+
+@ Triceps Stretch
+en: Overhead triceps stretch
+- Reach one arm overhead and bend the elbow so your hand drops behind your head.
+- Hold the elbow with your other hand.
+- Gently pull it toward your head.
+- Hold, then switch arms.
+pt: Alongamento de tríceps
+- Leve um braço acima da cabeça e dobre o cotovelo, com a mão atrás da cabeça.
+- Segure o cotovelo com a outra mão.
+- Puxe devagar em direção à cabeça.
+- Segure e troque de braço.
+
+@ Overhead Stretch
+en: Overhead reach
+- Stand tall and interlace your fingers.
+- Turn your palms up and push them toward the ceiling.
+- Keep your shoulders down.
+- Hold and breathe.
+pt: Alongamento acima da cabeça
+- Fique ereto e entrelace os dedos.
+- Vire as palmas para cima e empurre em direção ao teto.
+- Mantenha os ombros baixos.
+- Segure respirando.
+
+@ Upper Back Stretch
+en: Upper back stretch
+- Interlace your fingers in front of you.
+- Push your hands forward and round your upper back.
+- Let your head drop slightly.
+- Hold and breathe into your back.
+pt: Alongamento da parte alta das costas
+- Entrelace os dedos à sua frente.
+- Empurre as mãos para frente e arredonde as costas.
+- Deixe a cabeça cair um pouco.
+- Segure, respirando nas costas.
+
+@ Middle Back Stretch
+en: Standing twist
+- Stand with feet shoulder-width apart, hands on your hips.
+- Slowly turn your upper body to one side.
+- Keep your hips facing forward.
+- Hold, then turn to the other side.
+pt: Torção em pé
+- Fique com os pés na largura dos ombros, mãos na cintura.
+- Gire o tronco devagar para um lado.
+- Mantenha o quadril virado para frente.
+- Segure e gire para o outro lado.
+
+@ Spinal Stretch
+en: Seated spinal twist
+- Sit tall on a chair with your feet flat.
+- Place your hands behind your head.
+- Turn your upper body to one side as far as is comfortable.
+- Hold, then turn to the other side.
+pt: Torção sentado
+- Sente ereto numa cadeira, pés no chão.
+- Coloque as mãos atrás da cabeça.
+- Gire o tronco para um lado, até onde for confortável.
+- Segure e gire para o outro lado.
+
+@ Hug Knees To Chest
+en: Knees-to-chest stretch
+- Lie on your back.
+- Pull both knees toward your chest.
+- Hug them with your arms.
+- Hold and relax your lower back.
+pt: Joelhos ao peito
+- Deite de costas.
+- Puxe os dois joelhos em direção ao peito.
+- Abrace com os braços.
+- Segure e relaxe a lombar.
+
+@ One Knee To Chest
+en: Single knee-to-chest stretch
+- Lie on your back with both legs straight.
+- Pull one knee toward your chest.
+- Keep the other leg relaxed on the floor.
+- Hold, then switch legs.
+pt: Um joelho ao peito
+- Deite de costas com as pernas esticadas.
+- Puxe um joelho em direção ao peito.
+- Deixe a outra perna relaxada no chão.
+- Segure e troque de perna.
+
+@ Knee Across The Body
+en: Lying spinal twist
+- Lie on your back with your arms out to the sides.
+- Bend one knee and let it fall across your body.
+- Keep both shoulders on the floor.
+- Hold, then switch sides.
+pt: Torção deitado
+- Deite de costas com os braços abertos.
+- Dobre um joelho e leve-o para o lado oposto do corpo.
+- Mantenha os dois ombros no chão.
+- Segure e troque de lado.
+
+@ On Your Side Quad Stretch
+en: Side-lying quad stretch
+- Lie on your side.
+- Bend your top knee and hold that foot.
+- Pull your heel toward your glute, knees together.
+- Hold, then switch sides.
+pt: Alongamento de quadríceps deitado de lado
+- Deite de lado.
+- Dobre o joelho de cima e segure o pé.
+- Puxe o calcanhar em direção ao glúteo, joelhos juntos.
+- Segure e troque de lado.
+
+@ All Fours Quad Stretch
+en: Kneeling quad stretch
+- Start on your hands and knees.
+- Reach back with one hand and hold the opposite foot.
+- Pull your heel toward your glute.
+- Hold, then switch sides.
+pt: Alongamento de quadríceps em quatro apoios
+- Fique de quatro apoios.
+- Leve uma mão para trás e segure o pé oposto.
+- Puxe o calcanhar em direção ao glúteo.
+- Segure e troque de lado.
+
+@ The Straddle
+en: Straddle stretch
+- Sit with your legs spread wide and straight.
+- Sit tall.
+- Lean forward from your hips, reaching your hands ahead.
+- Hold and breathe.
+pt: Alongamento com pernas abertas
+- Sente com as pernas abertas e esticadas.
+- Fique ereto.
+- Incline o tronco à frente, levando as mãos adiante.
+- Segure respirando.
+
+@ Standing Lateral Stretch
+en: Standing side stretch
+- Stand tall and reach one arm overhead.
+- Lean your upper body to the opposite side.
+- Keep your hips steady.
+- Hold, then switch sides.
+pt: Alongamento lateral em pé
+- Fique ereto e leve um braço acima da cabeça.
+- Incline o tronco para o lado oposto.
+- Mantenha o quadril firme.
+- Segure e troque de lado.
+
+@ Side Neck Stretch
+en: Side neck stretch
+- Sit or stand tall.
+- Tilt your head so your ear moves toward one shoulder.
+- Keep the other shoulder down.
+- Hold, then switch sides.
+pt: Alongamento lateral do pescoço
+- Sente ou fique em pé, ereto.
+- Incline a cabeça, levando a orelha em direção a um ombro.
+- Mantenha o outro ombro baixo.
+- Segure e troque de lado.
+
+@ Chin To Chest Stretch
+en: Chin-to-chest stretch
+- Sit or stand tall.
+- Slowly drop your chin toward your chest.
+- Let the weight of your head stretch the back of your neck.
+- Hold and breathe.
+pt: Queixo ao peito
+- Sente ou fique em pé, ereto.
+- Abaixe o queixo devagar em direção ao peito.
+- Deixe o peso da cabeça alongar a nuca.
+- Segure respirando.
+
+@ Arm Circles
+en: Arm circles
+- Stand with your arms out to the sides at shoulder height.
+- Make small circles forward.
+- Gradually make them bigger.
+- Switch direction halfway.
+pt: Círculos com os braços
+- Fique em pé com os braços abertos na altura dos ombros.
+- Faça círculos pequenos para frente.
+- Aumente os círculos aos poucos.
+- Troque o sentido na metade.
+
+@ Shoulder Circles
+en: Shoulder rolls
+- Stand tall with your arms relaxed.
+- Lift your shoulders up, roll them back, then down.
+- Make the circles slow and big.
+- Switch direction halfway.
+pt: Rotação de ombros
+- Fique ereto com os braços relaxados.
+- Suba os ombros, leve para trás e desça.
+- Faça círculos lentos e amplos.
+- Troque o sentido na metade.
+
+@ Standing Hip Circles
+en: Hip circles
+- Stand with your hands on your hips.
+- Draw big, slow circles with your hips.
+- Keep your upper body steady.
+- Switch direction halfway.
+pt: Círculos com o quadril
+- Fique em pé com as mãos na cintura.
+- Faça círculos grandes e lentos com o quadril.
+- Mantenha o tronco firme.
+- Troque o sentido na metade.
+
+@ World's Greatest Stretch
+en: World's greatest stretch
+- Step into a deep lunge with your left foot forward.
+- Put your right hand on the floor.
+- Rotate your chest to the left and reach your left arm to the ceiling.
+- Return and repeat, then switch sides.
+pt: Melhor alongamento do mundo
+- Dê um passo à frente num afundo profundo com o pé esquerdo.
+- Apoie a mão direita no chão.
+- Gire o tronco para a esquerda e leve o braço esquerdo ao teto.
+- Volte e repita, depois troque de lado.
+
+@ Inchworm
+en: Inchworm
+- Stand tall and bend down to put your hands on the floor.
+- Walk your hands forward to a plank.
+- Walk your feet in toward your hands.
+- Stand up and repeat.
+pt: Lagarta
+- Fique em pé e incline o corpo até apoiar as mãos no chão.
+- Ande com as mãos até a posição de prancha.
+- Ande com os pés em direção às mãos.
+- Fique em pé e repita.
+
+@ Upward Stretch
+en: Overhead palm press
+- Stand tall and press your palms together overhead.
+- Reach up and slightly back.
+- Keep your back straight.
+- Hold and breathe.
+pt: Alongamento com palmas para cima
+- Fique ereto e junte as palmas acima da cabeça.
+- Estique para cima e um pouco para trás.
+- Mantenha as costas retas.
+- Segure respirando.
+
+@ Kneeling Forearm Stretch
+en: Kneeling wrist stretch
+- Kneel with your palms on the floor, fingers pointing toward your knees.
+- Keep your palms flat.
+- Slowly lean back until you feel your forearms stretch.
+- Hold and breathe.
+pt: Alongamento de punho ajoelhado
+- Ajoelhe com as palmas no chão, dedos apontando para os joelhos.
+- Mantenha as palmas apoiadas.
+- Incline o corpo para trás devagar até sentir o antebraço alongar.
+- Segure respirando.
+
+@ Wrist Circles
+en: Wrist circles
+- Hold your arms out in front of you.
+- Make slow circles with your hands.
+- Keep your forearms still.
+- Switch direction halfway.
+pt: Círculos com os punhos
+- Estique os braços à frente.
+- Faça círculos lentos com as mãos.
+- Mantenha os antebraços parados.
+- Troque o sentido na metade.
+
+@ Ankle Circles
+en: Ankle circles
+- Sit or stand on one leg.
+- Lift one foot slightly.
+- Draw slow circles with your toes.
+- Switch direction, then switch feet.
+pt: Círculos com os tornozelos
+- Sente ou fique apoiado em uma perna.
+- Tire um pé um pouco do chão.
+- Faça círculos lentos com a ponta do pé.
+- Troque o sentido e depois o pé.
+
+@ Superman
+en: Superman
+- Lie face down with your arms stretched out in front.
+- Lift your arms, chest and legs off the floor at the same time.
+- Hold for a second at the top.
+- Lower slowly.
+pt: Super-homem
+- Deite de barriga para baixo com os braços esticados à frente.
+- Tire braços, peito e pernas do chão ao mesmo tempo.
+- Segure por um segundo no alto.
+- Desça devagar.
+
+@ Pelvic Tilt Into Bridge
+en: Pelvic tilt to bridge
+- Lie on your back, knees bent, feet flat under your knees.
+- Tilt your tailbone up so your lower back presses into the floor.
+- Keep rolling up, one vertebra at a time, into a bridge.
+- Roll back down slowly.
+pt: Retroversão pélvica até a ponte
+- Deite de costas, joelhos dobrados, pés no chão abaixo dos joelhos.
+- Gire o cóccix para cima, pressionando a lombar no chão.
+- Continue subindo, vértebra por vértebra, até a ponte.
+- Desça devagar, enrolando a coluna.
+
+@ Standing Toe Touches
+en: Standing toe touch
+- Stand with your feet together and knees soft.
+- Hinge forward and let your arms hang toward your toes.
+- Relax your head and neck.
+- Roll up slowly to stand.
+pt: Alongamento em pé tocando os pés
+- Fique com os pés juntos e os joelhos levemente soltos.
+- Incline o tronco à frente e deixe os braços caírem em direção aos pés.
+- Relaxe a cabeça e o pescoço.
+- Suba devagar, enrolando a coluna.
+
+@ Dynamic Back Stretch
+en: Overhead arm swings
+- Stand with feet shoulder-width apart.
+- Keep your arms straight and swing them up in front of you.
+- Go a little higher each time until they pass your head.
+- Let them swing back down.
+pt: Balanço de braços para cima
+- Fique com os pés na largura dos ombros.
+- Com os braços esticados, balance-os para cima à frente.
+- Suba um pouco mais a cada vez, até passar da cabeça.
+- Deixe voltar para baixo.
+
+@ Hamstring-SMR
+en: Foam roll hamstrings
+- Sit with a foam roller under your thighs.
+- Lift your hips with your hands behind you.
+- Roll slowly from just above your knees to your glutes.
+- Pause on tight spots for a few breaths.
+pt: Rolo nos posteriores
+- Sente com o rolo sob as coxas.
+- Tire o quadril do chão apoiando as mãos atrás.
+- Role devagar de cima dos joelhos até o glúteo.
+- Pare nos pontos tensos por algumas respirações.
+
+@ Quadriceps-SMR
+en: Foam roll quads
+- Lie face down with a foam roller under your thighs.
+- Support yourself on your forearms.
+- Roll slowly from your hips to just above your knees.
+- Pause on tight spots.
+pt: Rolo nos quadríceps
+- Deite de barriga para baixo com o rolo sob as coxas.
+- Apoie-se nos antebraços.
+- Role devagar do quadril até acima dos joelhos.
+- Pare nos pontos tensos.
+
+@ Iliotibial Tract-SMR
+en: Foam roll outer thigh
+- Lie on your side with a foam roller under your outer thigh.
+- Cross your top leg over and put that foot on the floor.
+- Roll slowly from your hip to just above your knee.
+- Switch sides.
+pt: Rolo na lateral da coxa
+- Deite de lado com o rolo sob a lateral da coxa.
+- Cruze a perna de cima e apoie o pé no chão.
+- Role devagar do quadril até acima do joelho.
+- Troque de lado.
+
+@ Calves-SMR
+en: Foam roll calves
+- Sit with a foam roller under your calves.
+- Lift your hips with your hands behind you.
+- Roll slowly from your ankles to below your knees.
+- Cross one leg over the other to add pressure.
+pt: Rolo nas panturrilhas
+- Sente com o rolo sob as panturrilhas.
+- Tire o quadril do chão apoiando as mãos atrás.
+- Role devagar dos tornozelos até abaixo dos joelhos.
+- Cruze uma perna sobre a outra para aumentar a pressão.
+
+@ Latissimus Dorsi-SMR
+en: Foam roll lats
+- Lie on your side with a foam roller under your armpit.
+- Stretch your bottom arm overhead.
+- Roll slowly down the side of your back.
+- Switch sides.
+pt: Rolo na dorsal
+- Deite de lado com o rolo sob a axila.
+- Estique o braço de baixo acima da cabeça.
+- Role devagar pela lateral das costas.
+- Troque de lado.
+
+@ Rhomboids-SMR
+en: Foam roll upper back
+- Lie on your back with a foam roller under your shoulder blades.
+- Cross your arms over your chest.
+- Lift your hips and roll slowly between your upper and mid back.
+- Pause on tight spots.
+pt: Rolo na parte alta das costas
+- Deite de costas com o rolo sob as escápulas.
+- Cruze os braços sobre o peito.
+- Tire o quadril do chão e role devagar pela parte alta e média das costas.
+- Pare nos pontos tensos.

@@ -1,8 +1,9 @@
 import { computed, effect, signal } from '@preact/signals';
 import type { DayLog, Plan, PlanItem, Profile, Quest } from './types';
-import { getEx, imgUrl } from './exercises';
-import { mobilityFor, walkMinutes } from './generator';
+import { exName, getEx, imgUrl } from './exercises';
+import { generatePlan, mobilityFor, SESSIONS, walkMinutes } from './generator';
 import { waterL } from './calc';
+import { fmt, t, type Key } from './i18n';
 
 /* ---------- persistence (localStorage, fully offline) ---------- */
 const KEY = 'questfit.v1';
@@ -16,7 +17,23 @@ function load(): Saved {
   return { profile: null, plan: null, logs: {} };
 }
 
-const initial = load();
+/**
+ * Bring older saves up to date:
+ * - v0.1 stored the English workout title in `focus`; now it's the session key.
+ * - The exercise list was curated; a plan that uses removed exercises is rebuilt with the same seed.
+ */
+const OLD_TITLES: Record<string, string> = {
+  'Full body A': 'fullA', 'Full body B': 'fullB', 'Upper body': 'upper', 'Lower body': 'lower',
+  Push: 'push', Pull: 'pull', Legs: 'legs',
+};
+function migrate(s: Saved): Saved {
+  if (!s.plan || !s.profile) return s;
+  const week = s.plan.week.map((d) => ({ ...d, focus: d.focus && !SESSIONS[d.focus] ? OLD_TITLES[d.focus] ?? null : d.focus }));
+  const stale = week.some((d) => d.items.some((i) => !getEx(i.ex)));
+  return { ...s, plan: stale ? generatePlan(s.profile, s.plan.seed) : { ...s.plan, week } };
+}
+
+const initial = migrate(load());
 export const profile = signal<Profile | null>(initial.profile);
 export const plan = signal<Plan | null>(initial.plan);
 export const logs = signal<Record<string, DayLog>>(initial.logs ?? {});
@@ -94,16 +111,16 @@ export function questsFor(k: string): Quest[] {
   if (day.focus) {
     const mins = p.minutes;
     out.push({
-      key: 'workout', kind: 'workout', title: day.focus, diff: 'Hard', xp: XP.Hard,
-      detail: `${day.items.length} exercises, about ${mins} min`,
+      key: 'workout', kind: 'workout', title: t(`session.${day.focus}` as Key), diff: 'Hard', xp: XP.Hard,
+      detail: t('workout.detail', day.items.length, mins),
       image: day.items.find((i) => i.kind === 'main')?.ex,
     });
   }
   const walk = walkMinutes(p, rest);
-  out.push({ key: 'walk', kind: 'habit', title: `Walk ${walk} min`, detail: 'Any pace that lets you talk', diff: walk >= 25 ? 'Medium' : 'Easy', xp: walk >= 25 ? XP.Medium : XP.Easy, image: 'Trail_Running_Walking' });
+  out.push({ key: 'walk', kind: 'habit', title: t('quest.walk', walk), detail: t('quest.walk.detail'), diff: walk >= 25 ? 'Medium' : 'Easy', xp: walk >= 25 ? XP.Medium : XP.Easy, image: 'Trail_Running_Walking' });
   const mob = mobilityFor(p, fromKey(k).getTime() / 864e5 | 0);
-  out.push({ key: 'stretch', kind: 'habit', title: 'Stretch 5 min', detail: mob.map((id) => getEx(id)?.n).join(', '), diff: 'Easy', xp: XP.Easy, image: mob[0] });
-  out.push({ key: 'water', kind: 'habit', title: `Drink ${waterL(p).toFixed(1)} L of water`, detail: 'Spread it across the day', diff: 'Easy', xp: XP.Easy });
+  out.push({ key: 'stretch', kind: 'habit', title: t('quest.stretch'), detail: mob.map(exName).join(', '), diff: 'Easy', xp: XP.Easy, image: mob[0] });
+  out.push({ key: 'water', kind: 'habit', title: t('quest.water', fmt(waterL(p), 1)), detail: t('quest.water.detail'), diff: 'Easy', xp: XP.Easy });
   return out;
 }
 

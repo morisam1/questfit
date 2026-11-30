@@ -4,25 +4,17 @@ import type { Profile } from './types';
  * Standard estimation formulas. These are population averages, not a medical
  * assessment — the UI says so wherever the numbers are shown.
  */
-export const ACTIVITY = [
-  { label: 'Mostly sitting', hint: 'Desk job, little walking', factor: 1.2 },
-  { label: 'Lightly active', hint: 'Some walking most days', factor: 1.375 },
-  { label: 'Active', hint: 'On your feet a lot, or sport 3–5×/week', factor: 1.55 },
-  { label: 'Very active', hint: 'Physical job or daily hard training', factor: 1.725 },
-] as const;
+/** Activity multipliers for TDEE, index = Profile.activity. Labels live in i18n (activity.N). */
+export const ACTIVITY = [1.2, 1.375, 1.55, 1.725] as const;
 
 export function bmi(p: Pick<Profile, 'heightCm' | 'weightKg'>) {
   const m = p.heightCm / 100;
   return p.weightKg / (m * m);
 }
 
+/** WHO band index 0–5 (labels in i18n: bmi.N). */
 export function bmiBand(v: number) {
-  if (v < 18.5) return 'Underweight';
-  if (v < 25) return 'Healthy range';
-  if (v < 30) return 'Overweight';
-  if (v < 35) return 'Obesity, class 1';
-  if (v < 40) return 'Obesity, class 2';
-  return 'Obesity, class 3';
+  return v < 18.5 ? 0 : v < 25 ? 1 : v < 30 ? 2 : v < 35 ? 3 : v < 40 ? 4 : 5;
 }
 
 /** Mifflin-St Jeor. "Prefer not to say" uses the midpoint of both constants. */
@@ -32,7 +24,7 @@ export function bmr(p: Profile) {
 }
 
 export function tdee(p: Profile) {
-  return bmr(p) * ACTIVITY[p.activity].factor;
+  return bmr(p) * ACTIVITY[p.activity];
 }
 
 export function calorieTarget(p: Profile) {
@@ -68,12 +60,12 @@ export function lowImpact(p: Profile) {
 
 /** Reasons to suggest a check-up before starting. */
 export function cautions(p: Profile) {
-  const out: string[] = [];
+  const out: ('caution.age' | 'caution.bmiHigh' | 'caution.bmiLow' | 'caution.joints')[] = [];
   const b = bmi(p);
-  if (p.age >= 60) out.push('You are 60 or older.');
-  if (b >= 35) out.push('Your BMI is 35 or higher.');
-  if (b < 18.5) out.push('Your BMI is under 18.5.');
-  if (p.limits.length) out.push('You have joints to protect.');
+  if (p.age >= 60) out.push('caution.age');
+  if (b >= 35) out.push('caution.bmiHigh');
+  if (b < 18.5) out.push('caution.bmiLow');
+  if (p.limits.length) out.push('caution.joints');
   return out;
 }
 

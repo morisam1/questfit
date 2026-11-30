@@ -6,11 +6,12 @@ import { Session } from './screens/Session';
 import { Today } from './screens/Today';
 import { Wizard } from './screens/Wizard';
 import { editing, Icon, sessionDate, tab, Toast, type Tab } from './ui';
+import { t } from './lib/i18n';
 
-const TABS: [Tab, string, () => preact.JSX.Element][] = [
-  ['today', 'Today', Icon.today],
-  ['plan', 'Plan', Icon.plan],
-  ['body', 'Body', Icon.body],
+const TABS: [Tab, () => preact.JSX.Element][] = [
+  ['today', Icon.today],
+  ['plan', Icon.plan],
+  ['body', Icon.body],
 ];
 
 export function App() {
@@ -25,11 +26,11 @@ export function App() {
         {tab.value === 'body' && <Body />}
       </main>
       {!sessionDate.value && (
-        <nav class="tabs" aria-label="Sections">
-          {TABS.map(([k, label, I]) => (
+        <nav class="tabs">
+          {TABS.map(([k, I]) => (
             <button key={k} class={`tab ${tab.value === k ? 'on' : ''}`} aria-current={tab.value === k ? 'page' : undefined}
               onClick={() => { tab.value = k; scrollTo(0, 0); }}>
-              <I />{label}
+              <I />{t(`tab.${k}`)}
             </button>
           ))}
         </nav>

@@ -1,0 +1,587 @@
+@ Dumbbell Bicep Curl
+en: Dumbbell curl
+- Stand holding a dumbbell in each hand, palms forward.
+- Keep your elbows pinned to your sides.
+- Curl the weights up to your shoulders.
+- Lower slowly until your arms are straight.
+pt: Rosca direta com halteres
+- Fique em pé com um halter em cada mão, palmas para frente.
+- Mantenha os cotovelos colados ao corpo.
+- Suba os halteres até os ombros.
+- Desça devagar até esticar os braços.
+
+@ Hammer Curls
+en: Hammer curl
+- Stand holding dumbbells, palms facing your body.
+- Keep your elbows at your sides.
+- Curl both weights up without turning your wrists.
+- Lower slowly.
+pt: Rosca martelo
+- Fique em pé com os halteres, palmas viradas para o corpo.
+- Mantenha os cotovelos junto ao corpo.
+- Suba os halteres sem girar os punhos.
+- Desça devagar.
+
+@ Alternate Hammer Curl
+en: Alternating hammer curl
+- Stand holding dumbbells, palms facing your body.
+- Curl one weight up, keeping the elbow still.
+- Lower it, then curl the other arm.
+- Keep your body still. Don't swing.
+pt: Rosca martelo alternada
+- Fique em pé com os halteres, palmas viradas para o corpo.
+- Suba um halter, sem mexer o cotovelo.
+- Desça e suba o outro braço.
+- Mantenha o corpo parado, sem balançar.
+
+@ Concentration Curls
+en: Concentration curl
+- Sit on a bench, legs apart, holding a dumbbell in one hand.
+- Rest the back of that arm against your inner thigh.
+- Curl the weight up toward your shoulder.
+- Lower slowly. Switch arms after the set.
+pt: Rosca concentrada
+- Sente no banco, pernas afastadas, com um halter em uma mão.
+- Apoie o braço na parte interna da coxa.
+- Suba o halter em direção ao ombro.
+- Desça devagar. Troque de braço ao fim da série.
+
+@ Incline Dumbbell Curl
+en: Incline dumbbell curl
+- Sit back on an incline bench with your arms hanging straight down.
+- Turn your palms forward.
+- Curl both weights up without moving your elbows forward.
+- Lower slowly to a full stretch.
+pt: Rosca inclinada com halteres
+- Sente encostado no banco inclinado, braços pendurados.
+- Vire as palmas para frente.
+- Suba os halteres sem levar os cotovelos à frente.
+- Desça devagar até esticar bem.
+
+@ Zottman Curl
+en: Zottman curl
+- Stand with dumbbells, palms forward.
+- Curl both weights up.
+- At the top, turn your palms down.
+- Lower slowly palms-down, then turn them up again.
+pt: Rosca Zottman
+- Fique em pé com os halteres, palmas para frente.
+- Suba os halteres.
+- No alto, vire as palmas para baixo.
+- Desça devagar com as palmas para baixo e vire de novo embaixo.
+
+@ Barbell Curl
+en: Barbell curl
+- Stand holding a barbell, hands shoulder-width, palms up.
+- Keep your elbows at your sides.
+- Curl the bar up to your chest.
+- Lower slowly without swinging.
+pt: Rosca direta com barra
+- Fique em pé segurando a barra, mãos na largura dos ombros, palmas para cima.
+- Mantenha os cotovelos junto ao corpo.
+- Suba a barra até o peito.
+- Desça devagar, sem balançar.
+
+@ EZ-Bar Curl
+en: EZ-bar curl
+- Hold an EZ bar on the angled grips, palms up.
+- Keep your elbows at your sides.
+- Curl the bar up to your chest.
+- Lower slowly.
+pt: Rosca com barra W
+- Segure a barra W nas partes anguladas, palmas para cima.
+- Mantenha os cotovelos junto ao corpo.
+- Suba a barra até o peito.
+- Desça devagar.
+
+@ Preacher Curl
+en: Preacher curl
+- Sit at a preacher bench with your upper arms on the pad.
+- Hold the bar with palms up.
+- Curl it up until your forearms are vertical.
+- Lower slowly, but stop just short of locking your elbows.
+pt: Rosca Scott
+- Sente no banco Scott com os braços apoiados.
+- Segure a barra com as palmas para cima.
+- Suba até os antebraços ficarem na vertical.
+- Desça devagar, sem travar os cotovelos.
+
+@ Reverse Barbell Curl
+en: Reverse curl
+- Hold a barbell with palms facing down.
+- Keep your elbows at your sides.
+- Curl the bar up to your chest.
+- Lower slowly.
+pt: Rosca inversa
+- Segure a barra com as palmas para baixo.
+- Mantenha os cotovelos junto ao corpo.
+- Suba a barra até o peito.
+- Desça devagar.
+
+@ Standing Biceps Cable Curl
+en: Cable curl
+- Stand facing a low pulley with a straight bar, palms up.
+- Keep your elbows at your sides.
+- Curl the bar up to your chest.
+- Lower slowly against the cable.
+pt: Rosca na polia
+- Fique de frente para a polia baixa com a barra reta, palmas para cima.
+- Mantenha os cotovelos junto ao corpo.
+- Suba a barra até o peito.
+- Desça devagar, controlando o cabo.
+
+@ Cable Hammer Curls - Rope Attachment
+en: Rope hammer curl
+- Stand facing a low pulley holding a rope, palms facing each other.
+- Keep your elbows at your sides.
+- Curl the rope up toward your shoulders.
+- Lower slowly.
+pt: Rosca martelo na polia com corda
+- Fique de frente para a polia baixa segurando a corda, palmas uma de frente para a outra.
+- Mantenha os cotovelos junto ao corpo.
+- Suba a corda em direção aos ombros.
+- Desça devagar.
+
+@ Machine Preacher Curls
+en: Machine preacher curl
+- Sit in the machine with your upper arms on the pad.
+- Hold the handles, palms up.
+- Curl up until your forearms are vertical.
+- Lower slowly.
+pt: Rosca Scott na máquina
+- Sente na máquina com os braços apoiados.
+- Segure as alças com as palmas para cima.
+- Suba até os antebraços ficarem na vertical.
+- Desça devagar.
+
+@ Standing Dumbbell Calf Raise
+en: Dumbbell calf raise
+- Stand with the balls of your feet on a step, holding dumbbells.
+- Let your heels drop below the step.
+- Rise as high as you can onto your toes.
+- Pause, then lower slowly.
+pt: Panturrilha em pé com halteres
+- Fique com a ponta dos pés num degrau, segurando halteres.
+- Deixe os calcanhares descerem abaixo do degrau.
+- Suba o máximo que puder na ponta dos pés.
+- Pause e desça devagar.
+
+@ Calf Raise On A Dumbbell
+en: Single-leg calf raise
+- Stand on one foot on a step or dumbbell handle, holding a wall for balance.
+- Let your heel drop below your toes.
+- Rise onto your toes as high as you can.
+- Lower slowly. Switch legs after the set.
+pt: Panturrilha unilateral
+- Fique em um pé sobre um degrau, apoiando a mão na parede.
+- Deixe o calcanhar descer abaixo da ponta do pé.
+- Suba o máximo que puder na ponta do pé.
+- Desça devagar. Troque de perna ao fim da série.
+
+@ Dumbbell Seated One-Leg Calf Raise
+en: Seated calf raise with dumbbell
+- Sit with the ball of one foot on a step and a dumbbell on that knee.
+- Let your heel drop.
+- Push up onto your toes.
+- Lower slowly. Switch legs after the set.
+pt: Panturrilha sentado com halter
+- Sente com a ponta de um pé num degrau e um halter sobre o joelho.
+- Deixe o calcanhar descer.
+- Suba na ponta do pé.
+- Desça devagar. Troque de perna ao fim da série.
+
+@ Standing Barbell Calf Raise
+en: Barbell calf raise
+- Stand with a barbell across your upper back.
+- Keep your knees straight but not locked.
+- Rise onto your toes as high as you can.
+- Lower slowly.
+pt: Panturrilha em pé com barra
+- Fique em pé com a barra apoiada nas costas.
+- Mantenha os joelhos esticados, sem travar.
+- Suba o máximo que puder na ponta dos pés.
+- Desça devagar.
+
+@ Seated Calf Raise
+en: Seated calf machine
+- Sit with the pads on your thighs and the balls of your feet on the platform.
+- Release the safety lever.
+- Push up onto your toes.
+- Lower until you feel a stretch in your calves.
+pt: Panturrilha sentado na máquina
+- Sente com os apoios sobre as coxas e a ponta dos pés na plataforma.
+- Solte a trava de segurança.
+- Suba na ponta dos pés.
+- Desça até sentir a panturrilha alongar.
+
+@ Standing Calf Raises
+en: Standing calf machine
+- Stand under the shoulder pads with the balls of your feet on the platform.
+- Keep your legs straight.
+- Rise onto your toes.
+- Lower until your heels drop below the platform.
+pt: Panturrilha em pé na máquina
+- Fique sob os apoios de ombro, com a ponta dos pés na plataforma.
+- Mantenha as pernas esticadas.
+- Suba na ponta dos pés.
+- Desça até os calcanhares passarem da plataforma.
+
+@ Calf Press On The Leg Press Machine
+en: Leg press calf raise
+- Sit in the leg press with the balls of your feet at the bottom of the platform.
+- Straighten your legs without locking your knees.
+- Push the platform with your toes.
+- Let it come back slowly.
+pt: Panturrilha no leg press
+- Sente no leg press com a ponta dos pés na parte de baixo da plataforma.
+- Estique as pernas sem travar os joelhos.
+- Empurre a plataforma com a ponta dos pés.
+- Volte devagar.
+
+@ Calf Raises - With Bands
+en: Band calf raise
+- Stand on the middle of a band, holding the ends at your shoulders.
+- Keep your legs straight.
+- Rise onto your toes as high as you can.
+- Lower slowly.
+pt: Panturrilha com elástico
+- Pise no meio do elástico e segure as pontas na altura dos ombros.
+- Mantenha as pernas esticadas.
+- Suba o máximo que puder na ponta dos pés.
+- Desça devagar.
+
+@ Pushups
+en: Push-up
+- Start in a high plank, hands a bit wider than your shoulders.
+- Keep your body in a straight line.
+- Lower your chest until it almost touches the floor.
+- Push back up until your arms are straight.
+pt: Flexão de braço
+- Comece em prancha alta, mãos um pouco mais abertas que os ombros.
+- Mantenha o corpo em linha reta.
+- Desça o peito até quase encostar no chão.
+- Empurre de volta até esticar os braços.
+
+@ Push-Up Wide
+en: Wide push-up
+- Start in a push-up position with hands well outside your shoulders.
+- Keep your body straight.
+- Lower your chest toward the floor.
+- Push back up.
+pt: Flexão aberta
+- Comece na posição de flexão, mãos bem mais abertas que os ombros.
+- Mantenha o corpo reto.
+- Desça o peito em direção ao chão.
+- Empurre de volta.
+
+@ Incline Push-Up
+en: Incline push-up
+- Place your hands on a bench, table or wall edge.
+- Walk your feet back until your body is straight.
+- Lower your chest to the edge.
+- Push back up. The higher the surface, the easier it is.
+pt: Flexão inclinada
+- Apoie as mãos num banco, mesa ou parede.
+- Afaste os pés até o corpo ficar reto.
+- Desça o peito até a borda.
+- Empurre de volta. Quanto mais alto o apoio, mais fácil.
+
+@ Decline Push-Up
+en: Feet-up push-up
+- Put your feet on a bench and your hands on the floor.
+- Keep your body straight.
+- Lower your chest toward the floor.
+- Push back up.
+pt: Flexão declinada
+- Apoie os pés num banco e as mãos no chão.
+- Mantenha o corpo reto.
+- Desça o peito em direção ao chão.
+- Empurre de volta.
+
+@ Pushups (Close and Wide Hand Positions)
+en: Close-and-wide push-up
+- Do one push-up with your hands close together.
+- Walk your hands out wide.
+- Do one push-up with your hands wide.
+- Keep alternating. Keep your body straight.
+pt: Flexão fechada e aberta
+- Faça uma flexão com as mãos juntas.
+- Abra as mãos.
+- Faça uma flexão com as mãos afastadas.
+- Continue alternando, com o corpo reto.
+
+@ Clock Push-Up
+en: Clock push-up
+- Start in a push-up position.
+- Do one push-up.
+- Walk your hands a step to the side, like a clock hand.
+- Do the next push-up, moving around the circle.
+pt: Flexão relógio
+- Comece na posição de flexão.
+- Faça uma flexão.
+- Ande com as mãos um passo para o lado, como o ponteiro de um relógio.
+- Faça a próxima flexão, girando em círculo.
+
+@ Dumbbell Bench Press
+en: Dumbbell bench press
+- Lie on a bench with a dumbbell in each hand at chest level.
+- Plant your feet on the floor.
+- Press the weights up until your arms are straight.
+- Lower slowly to your chest.
+pt: Supino reto com halteres
+- Deite no banco com um halter em cada mão, na altura do peito.
+- Apoie bem os pés no chão.
+- Empurre os halteres para cima até esticar os braços.
+- Desça devagar até o peito.
+
+@ Incline Dumbbell Press
+en: Incline dumbbell press
+- Set a bench to a low incline and lie back with a dumbbell in each hand.
+- Start with the weights at your upper chest.
+- Press them up over your shoulders.
+- Lower slowly.
+pt: Supino inclinado com halteres
+- Incline o banco um pouco e deite com um halter em cada mão.
+- Comece com os halteres na parte de cima do peito.
+- Empurre para cima, acima dos ombros.
+- Desça devagar.
+
+@ Dumbbell Flyes
+en: Dumbbell fly
+- Lie on a bench holding dumbbells above your chest, palms facing.
+- Bend your elbows slightly and keep them that way.
+- Open your arms out wide until you feel a chest stretch.
+- Bring the weights back together over your chest.
+pt: Crucifixo com halteres
+- Deite no banco com os halteres acima do peito, palmas frente a frente.
+- Dobre um pouco os cotovelos e mantenha assim.
+- Abra os braços até sentir o peito alongar.
+- Feche os halteres de volta acima do peito.
+
+@ Incline Dumbbell Flyes
+en: Incline dumbbell fly
+- Lie on an incline bench holding dumbbells above your chest.
+- Keep a slight bend in your elbows.
+- Open your arms wide until you feel a stretch.
+- Bring the weights back together.
+pt: Crucifixo inclinado
+- Deite no banco inclinado com os halteres acima do peito.
+- Mantenha os cotovelos levemente dobrados.
+- Abra os braços até sentir alongar.
+- Feche os halteres de volta.
+
+@ Decline Dumbbell Bench Press
+en: Decline dumbbell press
+- Lie on a decline bench with your legs secured.
+- Hold the dumbbells at your lower chest.
+- Press them up until your arms are straight.
+- Lower slowly.
+pt: Supino declinado com halteres
+- Deite no banco declinado com as pernas presas.
+- Segure os halteres na parte de baixo do peito.
+- Empurre para cima até esticar os braços.
+- Desça devagar.
+
+@ Dumbbell Bench Press with Neutral Grip
+en: Neutral-grip dumbbell press
+- Lie on a bench, dumbbells at your chest, palms facing each other.
+- Keep your elbows close to your body.
+- Press the weights straight up.
+- Lower slowly.
+pt: Supino com halteres pegada neutra
+- Deite no banco, halteres no peito, palmas uma de frente para a outra.
+- Mantenha os cotovelos perto do corpo.
+- Empurre os halteres para cima.
+- Desça devagar.
+
+@ Straight-Arm Dumbbell Pullover
+en: Dumbbell pullover
+- Lie across a bench, holding one dumbbell above your chest with both hands.
+- Keep your arms almost straight.
+- Lower the weight back behind your head.
+- Pull it back over your chest.
+pt: Pullover com halter
+- Deite atravessado no banco, segurando um halter acima do peito com as duas mãos.
+- Mantenha os braços quase esticados.
+- Leve o halter para trás da cabeça.
+- Traga de volta acima do peito.
+
+@ Barbell Bench Press - Medium Grip
+en: Barbell bench press
+- Lie on the bench with your eyes under the bar.
+- Grip the bar a little wider than your shoulders.
+- Lower it to your mid-chest.
+- Press it back up. Use a spotter for heavy sets.
+pt: Supino reto com barra
+- Deite no banco com os olhos abaixo da barra.
+- Segure a barra um pouco mais aberto que os ombros.
+- Desça até o meio do peito.
+- Empurre de volta. Use um ajudante em cargas pesadas.
+
+@ Barbell Incline Bench Press - Medium Grip
+en: Incline barbell press
+- Lie on an incline bench and grip the bar a little wider than your shoulders.
+- Lift it off the rack.
+- Lower it to your upper chest.
+- Press it back up.
+pt: Supino inclinado com barra
+- Deite no banco inclinado e segure a barra um pouco mais aberto que os ombros.
+- Tire a barra do suporte.
+- Desça até a parte de cima do peito.
+- Empurre de volta.
+
+@ Decline Barbell Bench Press
+en: Decline barbell press
+- Lie on a decline bench with your legs secured.
+- Grip the bar a little wider than your shoulders.
+- Lower it to your lower chest.
+- Press it back up.
+pt: Supino declinado com barra
+- Deite no banco declinado com as pernas presas.
+- Segure a barra um pouco mais aberto que os ombros.
+- Desça até a parte de baixo do peito.
+- Empurre de volta.
+
+@ Wide-Grip Barbell Bench Press
+en: Wide-grip bench press
+- Lie on the bench and grip the bar wide.
+- Lift it off the rack.
+- Lower it to your mid-chest.
+- Press it back up.
+pt: Supino com pegada aberta
+- Deite no banco e segure a barra com as mãos bem afastadas.
+- Tire a barra do suporte.
+- Desça até o meio do peito.
+- Empurre de volta.
+
+@ Machine Bench Press
+en: Chest press machine
+- Adjust the seat so the handles are at chest height.
+- Grip the handles and sit with your back on the pad.
+- Press forward until your arms are straight.
+- Return slowly.
+pt: Supino na máquina
+- Ajuste o banco para as alças ficarem na altura do peito.
+- Segure as alças com as costas apoiadas.
+- Empurre até esticar os braços.
+- Volte devagar.
+
+@ Butterfly
+en: Pec deck
+- Sit with your back flat on the pad.
+- Hold the handles with arms out to your sides.
+- Bring the handles together in front of your chest.
+- Open your arms slowly.
+pt: Voador
+- Sente com as costas apoiadas.
+- Segure as alças com os braços abertos.
+- Junte as alças à frente do peito.
+- Abra os braços devagar.
+
+@ Cable Crossover
+en: Cable crossover
+- Stand between two high pulleys holding a handle in each hand.
+- Step forward and lean slightly.
+- Pull your hands down and together in front of your hips.
+- Let your arms open back slowly.
+pt: Crossover
+- Fique entre duas polias altas, uma alça em cada mão.
+- Dê um passo à frente e incline um pouco o tronco.
+- Puxe as mãos para baixo, juntando à frente do quadril.
+- Abra os braços devagar.
+
+@ Cable Chest Press
+en: Cable chest press
+- Stand between two cables set at chest height, facing away.
+- Hold the handles beside your chest.
+- Press forward until your arms are straight.
+- Return slowly.
+pt: Supino na polia
+- Fique entre duas polias na altura do peito, de costas para elas.
+- Segure as alças ao lado do peito.
+- Empurre para frente até esticar os braços.
+- Volte devagar.
+
+@ Leverage Chest Press
+en: Plate-loaded chest press
+- Sit with the handles at chest height.
+- Grip the handles and press forward.
+- Straighten your arms without locking your elbows.
+- Return slowly.
+pt: Supino articulado
+- Sente com as alças na altura do peito.
+- Segure as alças e empurre para frente.
+- Estique os braços sem travar os cotovelos.
+- Volte devagar.
+
+@ Smith Machine Bench Press
+en: Smith machine bench press
+- Lie on a bench under the Smith bar, aligned with your mid-chest.
+- Grip the bar a little wider than your shoulders and unlock it.
+- Lower it to your chest.
+- Press it back up.
+pt: Supino no Smith
+- Deite no banco sob a barra do Smith, alinhada ao meio do peito.
+- Segure um pouco mais aberto que os ombros e destrave.
+- Desça até o peito.
+- Empurre de volta.
+
+@ Bench Press - With Bands
+en: Band chest press
+- Wrap a band around your back, holding an end in each hand.
+- Start with your hands at your chest.
+- Press forward until your arms are straight.
+- Return slowly.
+pt: Supino com elástico
+- Passe o elástico pelas costas, segurando uma ponta em cada mão.
+- Comece com as mãos na altura do peito.
+- Empurre para frente até esticar os braços.
+- Volte devagar.
+
+@ Cross Over - With Bands
+en: Band chest fly
+- Anchor a band behind you at chest height and hold both ends.
+- Step forward to add tension, arms out to your sides.
+- Bring your hands together in front of your chest.
+- Open your arms slowly.
+pt: Crucifixo com elástico
+- Prenda o elástico atrás de você na altura do peito e segure as pontas.
+- Dê um passo à frente para tensionar, braços abertos.
+- Junte as mãos à frente do peito.
+- Abra os braços devagar.
+
+@ Alternating Floor Press
+en: Kettlebell floor press
+- Lie on the floor holding a kettlebell in each hand above your chest.
+- Lower one kettlebell until your elbow touches the floor.
+- Press it back up.
+- Alternate arms.
+pt: Supino no chão com kettlebell
+- Deite no chão com um kettlebell em cada mão acima do peito.
+- Desça um kettlebell até o cotovelo tocar o chão.
+- Empurre de volta.
+- Alterne os braços.
+
+@ One-Arm Kettlebell Floor Press
+en: One-arm kettlebell floor press
+- Lie on the floor holding one kettlebell above your chest.
+- Lower it until your elbow touches the floor.
+- Press it back up.
+- Switch arms after the set.
+pt: Supino unilateral no chão com kettlebell
+- Deite no chão com um kettlebell acima do peito.
+- Desça até o cotovelo tocar o chão.
+- Empurre de volta.
+- Troque de braço ao fim da série.
+
+@ Push-Ups With Feet On An Exercise Ball
+en: Push-up with feet on a ball
+- Start in a push-up position with your shins on an exercise ball.
+- Keep your body straight and steady.
+- Lower your chest toward the floor.
+- Push back up.
+pt: Flexão com pés na bola
+- Comece na posição de flexão com as canelas sobre a bola.
+- Mantenha o corpo reto e firme.
+- Desça o peito em direção ao chão.
+- Empurre de volta.

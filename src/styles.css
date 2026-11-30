@@ -275,6 +275,9 @@ input[type='range']::-moz-range-thumb { width: 22px; height: 22px; border-radius
 .seg { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; background: var(--card); padding: 6px; border-radius: 18px; }
 .seg button { height: 48px; border-radius: 13px; font-weight: 680; }
 .seg.three { grid-template-columns: repeat(3, 1fr); }
+.seg.two { grid-template-columns: repeat(2, 1fr); }
+.seg.compact { display: inline-grid; grid-template-columns: repeat(2, auto); padding: 4px; gap: 4px; border-radius: 14px; }
+.seg.compact button { height: 34px; padding: 0 12px; border-radius: 10px; font-size: 14px; }
 .seg button.on { background: var(--solid); color: var(--solid-fg); }
 .label { font-weight: 650; font-size: 15px; margin: 22px 0 10px; }
 

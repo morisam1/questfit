@@ -1,7 +1,7 @@
 import { signal } from '@preact/signals';
 import { useEffect, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
-import { getEx, imgUrl } from './lib/exercises';
+import { exName, getEx, imgUrl } from './lib/exercises';
 
 /* ---------- app-level UI state ---------- */
 export type Tab = 'today' | 'plan' | 'body';
@@ -53,7 +53,7 @@ export function ExImg({ id, frame = 0, alt = '' }: { id?: string; frame?: number
   const [failed, setFailed] = useState(false);
   useEffect(() => setFailed(false), [id, frame]);
   if (!id || failed) {
-    const n = id ? getEx(id)?.n ?? '' : '';
+    const n = id ? exName(id) : '';
     return <span class="h3 muted" aria-hidden="true">{n.slice(0, 1)}</span>;
   }
   return <img src={imgUrl(id, frame)} alt={alt} loading="lazy" decoding="async" onError={() => setFailed(true)} />;
@@ -72,7 +72,7 @@ export function Frames({ id }: { id: string }) {
   return (
     <div class="frames">
       {Array.from({ length: ex.g }, (_, i) => (
-        <img key={i} src={imgUrl(id, i)} alt={i === 0 ? ex.n : ''} style={{ opacity: i === f ? 1 : 0 }} />
+        <img key={i} src={imgUrl(id, i)} alt={i === 0 ? exName(id) : ''} style={{ opacity: i === f ? 1 : 0 }} />
       ))}
     </div>
   );
@@ -82,4 +82,4 @@ export function Chip({ children, tone = '', sm = false }: { children: ComponentC
   return <span class={`chip ${tone} ${sm ? 'sm' : ''}`}>{children}</span>;
 }
 
-export const fmt = (n: number) => Math.round(n).toLocaleString('en-US');
+export { fmt } from './lib/i18n';

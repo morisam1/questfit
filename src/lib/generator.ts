@@ -16,7 +16,15 @@ export function rng(seed: number) {
 
 /* ---------- what each slot in a session accepts ---------- */
 const has = (e: Exercise, ...m: string[]) => e.p.some((x) => m.includes(x));
+/** Source name from free-exercise-db (the id), used for rule matching in any language. */
+const nm = (e: Exercise) => e.id.replace(/_/g, ' ');
 const strength = (e: Exercise) => e.c === 'strength';
+
+/** Light, whole-body moves that work as a 1-minute warm-up. Cardio machines also qualify. */
+const WARMUPS = new Set([
+  'Fast_Skipping', 'Mountain_Climbers', 'Star_Jump', 'Carioca_Quick_Step', 'Double_Leg_Butt_Kick',
+  'Inchworm', 'Arm_Circles', 'Shoulder_Circles', 'Standing_Hip_Circles', 'Dynamic_Chest_Stretch', 'Worlds_Greatest_Stretch',
+]);
 
 const SLOTS: Record<SlotKey, (e: Exercise) => boolean> = {
   squat: (e) => strength(e) && has(e, 'quadriceps'),
@@ -29,18 +37,18 @@ const SLOTS: Record<SlotKey, (e: Exercise) => boolean> = {
   core: (e) => strength(e) && has(e, 'abdominals'),
   calves: (e) => strength(e) && has(e, 'calves'),
   cardio: (e) => e.c === 'cardio' || e.c === 'plyometrics',
-  warmup: (e) => (e.c === 'plyometrics' || e.c === 'cardio') && e.l === 'b',
+  warmup: (e) => e.c === 'cardio' || WARMUPS.has(e.id),
   stretch: (e) => e.c === 'stretching',
 };
 
-const SESSIONS: Record<string, { title: string; slots: SlotKey[]; muscles: string[] }> = {
-  fullA: { title: 'Full body A', slots: ['squat', 'hpush', 'pull', 'hinge', 'core', 'vpush'], muscles: ['quadriceps', 'chest', 'lats', 'hamstrings'] },
-  fullB: { title: 'Full body B', slots: ['hinge', 'vpush', 'pull', 'squat', 'core', 'hpush'], muscles: ['hamstrings', 'shoulders', 'middle back', 'quadriceps'] },
-  upper: { title: 'Upper body', slots: ['hpush', 'pull', 'vpush', 'pull', 'triceps', 'biceps'], muscles: ['chest', 'lats', 'shoulders', 'triceps'] },
-  lower: { title: 'Lower body', slots: ['squat', 'hinge', 'core', 'squat', 'calves', 'hinge'], muscles: ['quadriceps', 'hamstrings', 'glutes', 'calves'] },
-  push: { title: 'Push', slots: ['hpush', 'vpush', 'triceps', 'hpush', 'core', 'vpush'], muscles: ['chest', 'shoulders', 'triceps'] },
-  pull: { title: 'Pull', slots: ['pull', 'pull', 'biceps', 'hinge', 'core', 'biceps'], muscles: ['lats', 'middle back', 'biceps'] },
-  legs: { title: 'Legs', slots: ['squat', 'hinge', 'calves', 'squat', 'core', 'hinge'], muscles: ['quadriceps', 'hamstrings', 'glutes'] },
+export const SESSIONS: Record<string, { slots: SlotKey[]; muscles: string[] }> = {
+  fullA: { slots: ['squat', 'hpush', 'pull', 'hinge', 'core', 'vpush'], muscles: ['quadriceps', 'chest', 'lats', 'hamstrings'] },
+  fullB: { slots: ['hinge', 'vpush', 'pull', 'squat', 'core', 'hpush'], muscles: ['hamstrings', 'shoulders', 'middle back', 'quadriceps'] },
+  upper: { slots: ['hpush', 'pull', 'vpush', 'pull', 'triceps', 'biceps'], muscles: ['chest', 'lats', 'shoulders', 'triceps'] },
+  lower: { slots: ['squat', 'hinge', 'core', 'squat', 'calves', 'hinge'], muscles: ['quadriceps', 'hamstrings', 'glutes', 'calves'] },
+  push: { slots: ['hpush', 'vpush', 'triceps', 'hpush', 'core', 'vpush'], muscles: ['chest', 'shoulders', 'triceps'] },
+  pull: { slots: ['pull', 'pull', 'biceps', 'hinge', 'core', 'biceps'], muscles: ['lats', 'middle back', 'biceps'] },
+  legs: { slots: ['squat', 'hinge', 'calves', 'squat', 'core', 'hinge'], muscles: ['quadriceps', 'hamstrings', 'glutes'] },
 };
 
 function split(p: Profile): string[] {
@@ -69,11 +77,11 @@ export function pool(p: Profile): Exercise[] {
     if (!lv.includes(e.l) && e.c !== 'stretching') return false;
     if (soft && e.c === 'plyometrics') return false;
     if (p.limits.includes('back') && e.c !== 'stretching' && has(e, 'lower back')) return false;
-    for (const l of p.limits) if (AVOID[l].test(e.n)) return false;
-    const needsBar = /pull.?up|chin.?up|muscle.?up|hanging|\bdips?\b|toes to bar/i.test(e.n);
+    for (const l of p.limits) if (AVOID[l].test(nm(e))) return false;
+    const needsBar = /pull.?up|chin.?up|muscle.?up|hanging|\bdips?\b|toes to bar/i.test(nm(e));
     if (needsBar && !p.equipment.includes('bar') && !p.equipment.includes('gym')) return false;
-    if (/chains|with bands|partner|sled|tire|board press/i.test(e.n)) return false;
-    if (p.level === 0 && /chin.?up|pull.?up|muscle.?up|handstand|clean|snatch|one.?leg|single.?leg squat|pistol/i.test(e.n)) return false;
+    if (/chains|with bands|partner|sled|tire|board press/i.test(nm(e))) return false;
+    if (p.level === 0 && /chin.?up|pull.?up|muscle.?up|handstand|clean|snatch|one.?leg|single.?leg squat|pistol/i.test(nm(e))) return false;
     return true;
   });
 }
@@ -86,7 +94,7 @@ function score(e: Exercise, p: Profile, slot: SlotKey) {
   if (LEVELS[p.level].at(-1) === e.l) s += 1;
   if (e.q !== 'body' && p.equipment.includes(e.q)) s += 1; // use the gear you said you have
   if (slot === 'warmup' && e.q === 'body') s += 1.5;
-  if (/machine|smith|cable/i.test(e.n) && !p.equipment.includes('gym')) s -= 5;
+  if (/machine|smith|cable/i.test(nm(e)) && !p.equipment.includes('gym')) s -= 5;
   return s;
 }
 
@@ -124,7 +132,7 @@ function dose(p: Profile, e: Exercise, slot: SlotKey, kind: PlanItem['kind']): O
   const baseSets = { lose: 3, muscle: 4, fit: 3, habit: 2 }[p.goal];
   const sets = Math.max(2, baseSets - (p.level === 0 && p.goal !== 'habit' ? 1 : 0) - (p.minutes <= 15 ? 1 : 0));
   const rest = { lose: 45, muscle: 90, fit: 60, habit: 60 }[p.goal];
-  const isHold = e.f === 'static' || /plank|hold|wall sit|bridge/i.test(e.n);
+  const isHold = e.f === 'static' || /plank|hold|wall sit|bridge/i.test(nm(e));
   if (isHold) return { sets, secs: p.level === 0 ? 20 : p.level === 1 ? 30 : 45, rest };
   const reps = { lose: '12–15', muscle: slot === 'core' ? '12–15' : '8–12', fit: '10–12', habit: '8–10' }[p.goal];
   return { sets, reps, rest };
@@ -148,11 +156,16 @@ export function session(p: Profile, key: string, r: () => number, weekUse = new 
   if (p.minutes >= 30) add('warmup', 'warmup');
   const n = Math.max(2, MAIN_COUNT[p.minutes] - (p.goal === 'habit' ? 1 : 0));
   for (const slot of s.slots.slice(0, n)) add(slot, 'main');
+  // Strict equipment + joint limits can empty some slots; top up with moves that are always available.
+  for (const slot of ['core', 'hinge', 'squat', 'core'] as SlotKey[]) {
+    if (items.filter((i) => i.kind === 'main').length >= Math.min(n, 3)) break;
+    add(slot, 'main');
+  }
   if (p.goal === 'lose' && p.minutes >= 30) add(lowImpact(p) ? 'core' : 'cardio', 'finisher');
   add('stretch', 'cooldown', s.muscles);
   if (p.minutes >= 45) add('stretch', 'cooldown', s.muscles);
 
-  return { focus: s.title, items };
+  return { focus: key, items };
 }
 
 export function generatePlan(p: Profile, seed = Date.now() % 100000): Plan {

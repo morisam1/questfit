@@ -1,0 +1,603 @@
+# Exercise text, English and Brazilian Portuguese.
+# Format: "@ <source name>", then "en: <name>" with "- step" lines, then "pt: <name>" with "- step" lines.
+# Keep steps short: one action per line, plain words, 3–5 lines.
+
+@ Trail Running/Walking
+en: Walk or jog outside
+- Start at an easy pace for the first few minutes.
+- Stand tall and let your arms swing naturally.
+- Keep a pace where you can still talk.
+- Speed up a little once you feel warm.
+pt: Caminhada ou corrida ao ar livre
+- Comece em ritmo leve nos primeiros minutos.
+- Mantenha a postura ereta e deixe os braços balançarem.
+- Use um ritmo em que você ainda consiga conversar.
+- Acelere um pouco quando estiver aquecido.
+
+@ Jogging, Treadmill
+en: Treadmill jog
+- Step on with the belt stopped and clip in the safety key.
+- Start walking, then raise the speed to a light jog.
+- Land softly under your hips, not far in front.
+- Slow down to a walk for the last minute.
+pt: Trote na esteira
+- Suba com a esteira parada e prenda a chave de segurança.
+- Comece caminhando e aumente para um trote leve.
+- Pise suave, com o pé embaixo do quadril.
+- Volte a caminhar no último minuto.
+
+@ Walking, Treadmill
+en: Treadmill walk
+- Step on with the belt stopped and clip in the safety key.
+- Start slow, then pick a brisk pace.
+- Add a small incline to make it harder.
+- Let go of the handrails once you feel steady.
+pt: Caminhada na esteira
+- Suba com a esteira parada e prenda a chave de segurança.
+- Comece devagar e depois mantenha um passo rápido.
+- Use uma leve inclinação para deixar mais difícil.
+- Solte o apoio das mãos quando se sentir firme.
+
+@ Bicycling, Stationary
+en: Stationary bike
+- Set the seat so your knee is slightly bent at the bottom.
+- Start with light resistance.
+- Pedal at a steady pace, back straight.
+- Add resistance when it starts to feel easy.
+pt: Bicicleta ergométrica
+- Ajuste o banco para o joelho ficar levemente dobrado embaixo.
+- Comece com pouca carga.
+- Pedale em ritmo constante, com as costas retas.
+- Aumente a carga quando ficar fácil.
+
+@ Rowing, Stationary
+en: Rowing machine
+- Strap your feet in and hold the handle with straight arms.
+- Push with your legs first.
+- Lean back slightly, then pull the handle to your lower ribs.
+- Return in reverse: arms, then body, then legs.
+pt: Remo ergométrico
+- Prenda os pés e segure a alça com os braços esticados.
+- Empurre primeiro com as pernas.
+- Incline um pouco para trás e puxe a alça até as costelas.
+- Volte na ordem inversa: braços, tronco e pernas.
+
+@ Elliptical Trainer
+en: Elliptical
+- Step on and hold the moving handles.
+- Push and pull with your arms as your legs move.
+- Keep your heels down and your back straight.
+- Raise the resistance to make it harder.
+pt: Elíptico
+- Suba e segure as alças móveis.
+- Empurre e puxe com os braços enquanto as pernas se movem.
+- Mantenha os calcanhares apoiados e as costas retas.
+- Aumente a resistência para deixar mais difícil.
+
+@ Stairmaster
+en: Stair climber
+- Step on and hold the rails lightly for balance.
+- Climb at a steady pace, placing your whole foot on each step.
+- Stand tall instead of leaning on the rails.
+- Slow down if you can't keep good posture.
+pt: Simulador de escada
+- Suba e segure de leve nos apoios para equilíbrio.
+- Suba os degraus em ritmo constante, com o pé inteiro.
+- Fique ereto, sem se apoiar no corrimão.
+- Diminua o ritmo se perder a postura.
+
+@ Mountain Climbers
+en: Mountain climbers
+- Start in a high plank, hands under your shoulders.
+- Drive one knee toward your chest.
+- Switch legs quickly, like running in place.
+- Keep your hips low and your back flat.
+pt: Escalador
+- Comece em prancha alta, mãos abaixo dos ombros.
+- Leve um joelho em direção ao peito.
+- Troque as pernas rápido, como se estivesse correndo.
+- Mantenha o quadril baixo e as costas retas.
+
+@ Fast Skipping
+en: Fast skips
+- Skip forward on the balls of your feet.
+- Lift each knee to hip height.
+- Swing your arms in rhythm with your legs.
+- Keep the contacts short and quick.
+pt: Skipping rápido
+- Avance saltitando na ponta dos pés.
+- Suba cada joelho até a altura do quadril.
+- Balance os braços no ritmo das pernas.
+- Mantenha os toques no chão curtos e rápidos.
+
+@ Double Leg Butt Kick
+en: Butt-kick jumps
+- Stand with feet hip-width apart.
+- Jump straight up and kick both heels toward your glutes.
+- Land softly on the balls of your feet.
+- Reset your balance before the next jump.
+pt: Salto com calcanhar no glúteo
+- Fique em pé com os pés na largura do quadril.
+- Salte e leve os dois calcanhares em direção ao glúteo.
+- Aterrisse suave, na ponta dos pés.
+- Recupere o equilíbrio antes do próximo salto.
+
+@ Star Jump
+en: Star jumps
+- Crouch slightly with your arms down.
+- Jump up, spreading your arms and legs into a star.
+- Bring your arms and legs back in before you land.
+- Land softly with bent knees.
+pt: Salto estrela
+- Agache um pouco com os braços para baixo.
+- Salte abrindo braços e pernas, formando uma estrela.
+- Feche braços e pernas antes de aterrissar.
+- Aterrisse suave, com os joelhos dobrados.
+
+@ Knee Tuck Jump
+en: Tuck jumps
+- Stand with feet hip-width apart.
+- Jump up and pull both knees toward your chest.
+- Land softly with bent knees.
+- Jump again right away, keeping the rhythm.
+pt: Salto grupado
+- Fique em pé com os pés na largura do quadril.
+- Salte e puxe os dois joelhos em direção ao peito.
+- Aterrisse suave, com os joelhos dobrados.
+- Salte de novo em seguida, mantendo o ritmo.
+
+@ Split Jump
+en: Split jumps
+- Start in a lunge, one foot forward.
+- Jump up and switch legs in the air.
+- Land softly in a lunge with the other leg forward.
+- Keep your chest up and your front knee over your foot.
+pt: Afundo com salto
+- Comece na posição de afundo, um pé à frente.
+- Salte e troque as pernas no ar.
+- Aterrisse suave no afundo com a outra perna à frente.
+- Mantenha o peito erguido e o joelho alinhado ao pé.
+
+@ Lateral Bound
+en: Side bounds
+- Stand on your right leg.
+- Jump sideways to the left and land on your left leg.
+- Hold the landing for a second.
+- Jump back to the right.
+pt: Salto lateral
+- Fique apoiado na perna direita.
+- Salte para a esquerda e aterrisse na perna esquerda.
+- Segure a aterrissagem por um segundo.
+- Salte de volta para a direita.
+
+@ Standing Long Jump
+en: Broad jump
+- Stand with feet shoulder-width apart.
+- Swing your arms back and bend your knees.
+- Jump forward as far as you can.
+- Land on both feet with bent knees, then walk back.
+pt: Salto em distância parado
+- Fique com os pés na largura dos ombros.
+- Leve os braços para trás e dobre os joelhos.
+- Salte para frente o mais longe que conseguir.
+- Aterrisse com os dois pés e joelhos dobrados, depois volte andando.
+
+@ Plyo Push-up
+en: Clap push-up
+- Start in a push-up position.
+- Lower your chest toward the floor.
+- Push up hard so your hands leave the floor.
+- Land softly with bent elbows and go straight into the next rep.
+pt: Flexão explosiva
+- Comece na posição de flexão.
+- Desça o peito em direção ao chão.
+- Empurre forte para as mãos saírem do chão.
+- Aterrisse suave, com os cotovelos dobrados, e repita.
+
+@ Overhead Slam
+en: Ball slam
+- Hold a medicine ball with both hands.
+- Raise it overhead, rising onto your toes.
+- Slam it into the floor as hard as you can.
+- Catch it on the bounce or pick it up and repeat.
+pt: Arremesso de bola no chão
+- Segure uma medicine ball com as duas mãos.
+- Leve a bola acima da cabeça, subindo na ponta dos pés.
+- Arremesse a bola no chão com força.
+- Pegue no rebote ou do chão e repita.
+
+@ Medicine Ball Chest Pass
+en: Medicine ball chest pass
+- Hold a medicine ball at your chest.
+- Step forward and push the ball straight out at a wall.
+- Catch it on the rebound, bringing it back to your chest.
+- Keep it quick and controlled.
+pt: Passe de peito com medicine ball
+- Segure a medicine ball na altura do peito.
+- Dê um passo à frente e lance a bola reto contra a parede.
+- Pegue no rebote, trazendo a bola de volta ao peito.
+- Faça rápido e com controle.
+
+@ Carioca Quick Step
+en: Carioca
+- Move sideways, crossing your trailing foot behind your lead foot.
+- Step out with the lead foot again.
+- Cross in front on the next step.
+- Keep your hips turning and your feet light.
+pt: Deslocamento carioca
+- Desloque-se de lado, cruzando o pé de trás por trás.
+- Abra de novo com o pé da frente.
+- No passo seguinte, cruze pela frente.
+- Gire o quadril e mantenha os pés leves.
+
+@ Rocket Jump
+en: Rocket jump
+- Stand with feet shoulder-width apart, arms by your sides.
+- Squat down halfway.
+- Jump as high as you can, reaching your arms overhead.
+- Land softly and reset.
+pt: Salto foguete
+- Fique com os pés na largura dos ombros, braços ao lado do corpo.
+- Agache até a metade.
+- Salte o mais alto que conseguir, esticando os braços para cima.
+- Aterrisse suave e recomece.
+
+@ Bench Jump
+en: Bench jump
+- Stand facing a sturdy bench or box.
+- Bend your knees and swing your arms back.
+- Jump up and land softly on top with both feet.
+- Step down, don't jump down.
+pt: Salto no banco
+- Fique de frente para um banco ou caixa firme.
+- Dobre os joelhos e leve os braços para trás.
+- Salte e aterrisse suave em cima, com os dois pés.
+- Desça andando, sem pular para trás.
+
+@ Plank
+en: Plank
+- Rest on your forearms and toes, elbows under shoulders.
+- Make a straight line from head to heels.
+- Squeeze your glutes and tighten your stomach.
+- Hold and breathe slowly. Don't let your hips sag.
+pt: Prancha
+- Apoie os antebraços e as pontas dos pés, cotovelos abaixo dos ombros.
+- Forme uma linha reta da cabeça aos calcanhares.
+- Contraia o glúteo e o abdômen.
+- Segure respirando devagar. Não deixe o quadril cair.
+
+@ Side Bridge
+en: Side plank
+- Lie on your side, propped on one forearm, elbow under shoulder.
+- Stack your feet and lift your hips off the floor.
+- Keep your body in a straight line.
+- Hold, then switch sides.
+pt: Prancha lateral
+- Deite de lado, apoiado em um antebraço, cotovelo abaixo do ombro.
+- Coloque um pé sobre o outro e tire o quadril do chão.
+- Mantenha o corpo em linha reta.
+- Segure e depois troque de lado.
+
+@ Crunches
+en: Crunch
+- Lie on your back, knees bent, feet flat.
+- Cross your arms on your chest.
+- Curl your shoulders off the floor using your stomach.
+- Lower slowly. Don't pull on your neck.
+pt: Abdominal supra
+- Deite de costas, joelhos dobrados e pés no chão.
+- Cruze os braços sobre o peito.
+- Tire os ombros do chão contraindo o abdômen.
+- Desça devagar. Não puxe o pescoço.
+
+@ Reverse Crunch
+en: Reverse crunch
+- Lie on your back, hands by your sides, knees bent at 90°.
+- Use your lower stomach to curl your hips off the floor.
+- Bring your knees toward your chest.
+- Lower slowly without swinging.
+pt: Abdominal infra
+- Deite de costas, mãos ao lado do corpo, joelhos dobrados a 90°.
+- Use a parte baixa do abdômen para tirar o quadril do chão.
+- Leve os joelhos em direção ao peito.
+- Desça devagar, sem balançar.
+
+@ Dead Bug
+en: Dead bug
+- Lie on your back, arms up, knees bent at 90° above your hips.
+- Press your lower back into the floor.
+- Lower your right arm and left leg toward the floor.
+- Bring them back and switch sides.
+pt: Inseto morto
+- Deite de costas, braços para cima e joelhos a 90° acima do quadril.
+- Pressione a lombar contra o chão.
+- Estenda o braço direito e a perna esquerda em direção ao chão.
+- Volte e troque de lado.
+
+@ Bent-Knee Hip Raise
+en: Bent-knee hip raise
+- Lie on your back, arms by your sides.
+- Lift your feet slightly with knees bent.
+- Pull your knees in and lift your hips off the floor.
+- Lower with control until your feet hover again.
+pt: Elevação de quadril com joelhos dobrados
+- Deite de costas, braços ao lado do corpo.
+- Tire os pés um pouco do chão, com os joelhos dobrados.
+- Puxe os joelhos e tire o quadril do chão.
+- Desça com controle até os pés ficarem suspensos.
+
+@ Cross-Body Crunch
+en: Cross-body crunch
+- Lie on your back, knees bent, hands lightly behind your head.
+- Curl up and twist, bringing one elbow toward the opposite knee.
+- Lower back down.
+- Switch sides on each rep.
+pt: Abdominal cruzado
+- Deite de costas, joelhos dobrados, mãos leves atrás da cabeça.
+- Suba girando e leve um cotovelo em direção ao joelho oposto.
+- Desça de volta.
+- Alterne os lados a cada repetição.
+
+@ Russian Twist
+en: Russian twist
+- Sit with knees bent and lean back slightly.
+- Hold your hands together in front of your chest.
+- Turn your torso to one side, then the other.
+- Lift your feet to make it harder.
+pt: Rotação russa
+- Sente com os joelhos dobrados e incline o tronco um pouco para trás.
+- Junte as mãos à frente do peito.
+- Gire o tronco para um lado e depois para o outro.
+- Tire os pés do chão para dificultar.
+
+@ Air Bike
+en: Bicycle crunch
+- Lie on your back, hands lightly behind your head.
+- Lift your shoulders and both feet off the floor.
+- Bring one knee in as you twist the opposite elbow toward it.
+- Switch sides in a slow pedaling motion.
+pt: Abdominal bicicleta
+- Deite de costas, mãos leves atrás da cabeça.
+- Tire os ombros e os pés do chão.
+- Traga um joelho e gire o cotovelo oposto em direção a ele.
+- Alterne os lados, como se pedalasse devagar.
+
+@ Flat Bench Lying Leg Raise
+en: Lying leg raise
+- Lie on a bench or the floor, holding on behind your head.
+- Keep your legs straight and together.
+- Raise them until they point at the ceiling.
+- Lower slowly without arching your back.
+pt: Elevação de pernas deitado
+- Deite no banco ou no chão, segurando atrás da cabeça.
+- Mantenha as pernas esticadas e juntas.
+- Suba as pernas até apontarem para o teto.
+- Desça devagar, sem arquear a lombar.
+
+@ Sit-Up
+en: Sit-up
+- Lie on your back, knees bent, feet anchored.
+- Cross your arms on your chest.
+- Sit all the way up using your stomach.
+- Lower back down slowly.
+pt: Abdominal completo
+- Deite de costas, joelhos dobrados e pés presos.
+- Cruze os braços sobre o peito.
+- Suba até sentar, usando o abdômen.
+- Desça devagar.
+
+@ 3/4 Sit-Up
+en: Three-quarter sit-up
+- Lie on your back, knees bent, feet flat.
+- Reach your arms toward your knees.
+- Curl up about three-quarters of the way.
+- Lower slowly without letting your shoulders rest.
+pt: Abdominal 3/4
+- Deite de costas, joelhos dobrados e pés no chão.
+- Estique os braços em direção aos joelhos.
+- Suba até cerca de três quartos do caminho.
+- Desça devagar, sem encostar os ombros.
+
+@ Alternate Heel Touchers
+en: Heel touches
+- Lie on your back, knees bent, feet wide apart.
+- Lift your shoulders slightly off the floor.
+- Reach your right hand to your right heel.
+- Then reach your left hand to your left heel.
+pt: Toque no calcanhar
+- Deite de costas, joelhos dobrados e pés afastados.
+- Tire os ombros um pouco do chão.
+- Leve a mão direita até o calcanhar direito.
+- Depois leve a mão esquerda até o calcanhar esquerdo.
+
+@ Oblique Crunches - On The Floor
+en: Side crunch
+- Lie on your back and drop both knees to one side.
+- Place your hands lightly behind your head.
+- Curl your shoulders straight up off the floor.
+- Lower slowly. Switch sides after the set.
+pt: Abdominal oblíquo
+- Deite de costas e tombe os dois joelhos para um lado.
+- Coloque as mãos leves atrás da cabeça.
+- Tire os ombros do chão, subindo reto.
+- Desça devagar. Troque de lado ao fim da série.
+
+@ Hanging Leg Raise
+en: Hanging leg raise
+- Hang from a pull-up bar with straight arms.
+- Keep your legs together.
+- Raise your legs until your thighs pass parallel to the floor.
+- Lower slowly without swinging.
+pt: Elevação de pernas na barra
+- Fique pendurado na barra com os braços esticados.
+- Mantenha as pernas juntas.
+- Suba as pernas até as coxas passarem da linha do quadril.
+- Desça devagar, sem balançar.
+
+@ Spider Crawl
+en: Spider-man plank
+- Start in a low push-up position.
+- Bring one knee out to the side toward your elbow.
+- Return the leg and switch sides.
+- Keep your hips level.
+pt: Prancha homem-aranha
+- Comece na posição baixa da flexão.
+- Leve um joelho para o lado, em direção ao cotovelo.
+- Volte a perna e troque de lado.
+- Mantenha o quadril nivelado.
+
+@ Jackknife Sit-Up
+en: V-up
+- Lie flat with arms stretched overhead.
+- Lift your arms and straight legs at the same time.
+- Reach your hands toward your feet at the top.
+- Lower slowly to the start.
+pt: Abdominal canivete
+- Deite com os braços esticados acima da cabeça.
+- Suba braços e pernas esticadas ao mesmo tempo.
+- Leve as mãos em direção aos pés no alto.
+- Desça devagar até o início.
+
+@ Tuck Crunch
+en: Tuck crunch
+- Lie on your back with knees pulled in toward your chest.
+- Place your hands lightly behind your head.
+- Curl your shoulders up toward your knees.
+- Lower slowly, keeping your knees in.
+pt: Abdominal grupado
+- Deite de costas com os joelhos puxados em direção ao peito.
+- Coloque as mãos leves atrás da cabeça.
+- Suba os ombros em direção aos joelhos.
+- Desça devagar, mantendo os joelhos recolhidos.
+
+@ Seated Leg Tucks
+en: Seated knee tuck
+- Sit on the edge of a bench and hold its sides.
+- Lean back and stretch your legs out.
+- Pull your knees toward your chest.
+- Stretch your legs out again without touching the floor.
+pt: Abdominal sentado
+- Sente na beira de um banco e segure nas laterais.
+- Incline o tronco para trás e estique as pernas.
+- Puxe os joelhos em direção ao peito.
+- Estique de novo, sem encostar os pés no chão.
+
+@ Cable Crunch
+en: Cable crunch
+- Kneel facing a high pulley, holding a rope by your head.
+- Keep your hips still.
+- Curl your chest down toward your knees.
+- Return slowly, keeping tension in your stomach.
+pt: Abdominal na polia
+- Ajoelhe de frente para a polia alta, segurando a corda junto à cabeça.
+- Mantenha o quadril parado.
+- Curve o tronco, levando o peito em direção aos joelhos.
+- Volte devagar, sem soltar o abdômen.
+
+@ Ab Crunch Machine
+en: Ab crunch machine
+- Sit in the machine and set a light weight.
+- Hold the handles and place your feet under the pads.
+- Curl forward using your stomach.
+- Return slowly without letting the weights touch.
+pt: Abdominal na máquina
+- Sente na máquina e escolha uma carga leve.
+- Segure as alças e prenda os pés sob os apoios.
+- Curve o tronco para frente usando o abdômen.
+- Volte devagar, sem deixar o peso encostar.
+
+@ Pallof Press
+en: Pallof press
+- Stand side-on to a cable set at chest height.
+- Hold the handle at your chest with both hands.
+- Press it straight out and hold for a breath.
+- Bring it back. Don't let your body twist.
+pt: Pallof press
+- Fique de lado para a polia na altura do peito.
+- Segure a alça junto ao peito com as duas mãos.
+- Empurre para frente e segure por uma respiração.
+- Volte. Não deixe o tronco girar.
+
+@ Standing Cable Wood Chop
+en: Cable wood chop
+- Stand side-on to a high pulley, holding the handle with both hands.
+- Pull it down and across your body to the opposite hip.
+- Turn your hips and pivot your back foot.
+- Return slowly. Switch sides after the set.
+pt: Lenhador na polia
+- Fique de lado para a polia alta, segurando a alça com as duas mãos.
+- Puxe na diagonal até o quadril oposto.
+- Gire o quadril e o pé de trás.
+- Volte devagar. Troque de lado ao fim da série.
+
+@ Exercise Ball Crunch
+en: Ball crunch
+- Sit on an exercise ball and walk forward until it supports your lower back.
+- Cross your arms on your chest.
+- Curl your shoulders up.
+- Lower slowly over the ball.
+pt: Abdominal na bola
+- Sente na bola e ande para frente até ela apoiar a lombar.
+- Cruze os braços sobre o peito.
+- Suba os ombros contraindo o abdômen.
+- Desça devagar sobre a bola.
+
+@ Exercise Ball Pull-In
+en: Ball knee tuck
+- Start in a push-up position with your shins on an exercise ball.
+- Pull your knees toward your chest, rolling the ball in.
+- Keep your back flat.
+- Push your legs back out.
+pt: Recolhimento na bola
+- Comece na posição de flexão com as canelas sobre a bola.
+- Puxe os joelhos em direção ao peito, rolando a bola.
+- Mantenha as costas retas.
+- Estique as pernas de volta.
+
+@ Barbell Ab Rollout - On Knees
+en: Barbell rollout
+- Kneel and hold a loaded barbell with hands shoulder-width apart.
+- Roll the bar forward slowly, stretching your body out.
+- Go only as far as you can without your lower back sagging.
+- Pull back in using your stomach.
+pt: Rolamento com barra
+- Ajoelhe e segure a barra com as mãos na largura dos ombros.
+- Role a barra para frente devagar, alongando o corpo.
+- Vá só até onde a lombar não cair.
+- Volte usando o abdômen.
+
+@ Kettlebell Windmill
+en: Kettlebell windmill
+- Press a kettlebell overhead with one arm. Turn your feet away from it.
+- Watch the kettlebell the whole time.
+- Push your hip out and lower your free hand down your leg.
+- Stand back up slowly. Switch sides after the set.
+pt: Moinho com kettlebell
+- Leve o kettlebell acima da cabeça com um braço. Gire os pés para o lado oposto.
+- Olhe para o kettlebell o tempo todo.
+- Empurre o quadril para o lado e desça a mão livre pela perna.
+- Suba devagar. Troque de lado ao fim da série.
+
+@ Dumbbell Side Bend
+en: Dumbbell side bend
+- Stand holding a dumbbell in one hand.
+- Bend sideways toward the dumbbell.
+- Come back up using the opposite side of your waist.
+- Switch sides after the set.
+pt: Flexão lateral com halter
+- Fique em pé segurando um halter em uma mão.
+- Incline o tronco para o lado do halter.
+- Volte usando o lado oposto da cintura.
+- Troque de lado ao fim da série.
+
+@ One-Arm Medicine Ball Slam
+en: One-arm ball slam
+- Hold a medicine ball overhead in one hand.
+- Slam it down beside your opposite foot.
+- Bend your knees as you throw.
+- Pick it up and switch arms.
+pt: Arremesso unilateral de bola
+- Segure a medicine ball acima da cabeça com uma mão.
+- Arremesse no chão, ao lado do pé oposto.
+- Dobre os joelhos ao arremessar.
+- Pegue a bola e troque de braço.

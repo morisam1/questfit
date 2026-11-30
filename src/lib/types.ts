@@ -23,7 +23,6 @@ export interface Profile {
 /** Compact exercise record (see scripts/build-exercises.mjs) */
 export interface Exercise {
   id: string;
-  n: string;
   c: 'strength' | 'stretching' | 'plyometrics' | 'cardio';
   l: 'b' | 'i' | 'e';
   m: 0 | 1;
@@ -31,7 +30,6 @@ export interface Exercise {
   q: Equip;
   p: string[];
   s: string[];
-  i: string[];
   g: number;
 }
 
@@ -50,7 +48,7 @@ export interface PlanItem {
 }
 
 export interface DayPlan {
-  /** Workout title, or null on rest days */
+  /** Session key (fullA, upper, push …), or null on rest days. Older saves stored the English title. */
   focus: string | null;
   items: PlanItem[];
 }

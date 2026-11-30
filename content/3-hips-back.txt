@@ -1,0 +1,527 @@
+@ Butt Lift (Bridge)
+en: Glute bridge
+- Lie on your back, knees bent, feet flat and hip-width apart.
+- Push through your heels and lift your hips.
+- Stop when your body makes a straight line from knees to shoulders.
+- Squeeze your glutes, then lower slowly.
+pt: Ponte de glúteo
+- Deite de costas, joelhos dobrados, pés no chão na largura do quadril.
+- Empurre pelos calcanhares e suba o quadril.
+- Pare quando o corpo formar uma linha dos joelhos aos ombros.
+- Contraia o glúteo e desça devagar.
+
+@ Single Leg Glute Bridge
+en: Single-leg glute bridge
+- Lie on your back, one knee bent and the other leg straight.
+- Push through the bent leg's heel to lift your hips.
+- Keep your hips level.
+- Lower slowly. Switch legs after the set.
+pt: Ponte de glúteo unilateral
+- Deite de costas, um joelho dobrado e a outra perna esticada.
+- Empurre pelo calcanhar da perna dobrada e suba o quadril.
+- Mantenha o quadril nivelado.
+- Desça devagar. Troque de perna ao fim da série.
+
+@ Glute Kickback
+en: Kneeling kickback
+- Start on your hands and knees.
+- Keep your knee bent and push one foot up toward the ceiling.
+- Stop when your thigh is in line with your body.
+- Lower slowly. Switch legs after the set.
+pt: Coice de glúteo
+- Fique de quatro apoios.
+- Com o joelho dobrado, empurre um pé em direção ao teto.
+- Pare quando a coxa ficar alinhada ao corpo.
+- Desça devagar. Troque de perna ao fim da série.
+
+@ Leg Lift
+en: Standing leg lift
+- Stand tall holding a chair or wall for balance.
+- Keep one leg straight and lift it back behind you.
+- Squeeze your glute at the top. Don't arch your back.
+- Lower slowly. Switch legs after the set.
+pt: Elevação de perna para trás
+- Fique em pé, segurando numa cadeira ou parede.
+- Com a perna esticada, leve-a para trás.
+- Contraia o glúteo no alto, sem arquear as costas.
+- Desça devagar. Troque de perna ao fim da série.
+
+@ Step-up with Knee Raise
+en: Step-up with knee drive
+- Stand facing a sturdy step or bench.
+- Step up with one foot and stand tall on it.
+- Drive the other knee up to hip height.
+- Step back down. Alternate legs.
+pt: Subida no banco com elevação de joelho
+- Fique de frente para um degrau ou banco firme.
+- Suba com um pé e fique ereto sobre ele.
+- Leve o outro joelho até a altura do quadril.
+- Desça. Alterne as pernas.
+
+@ Barbell Hip Thrust
+en: Barbell hip thrust
+- Sit with your upper back against a bench and a padded bar over your hips.
+- Plant your feet, knees bent.
+- Push through your heels and lift your hips until your body is flat.
+- Squeeze your glutes, then lower slowly.
+pt: Elevação pélvica com barra
+- Sente com a parte de cima das costas no banco e a barra acolchoada sobre o quadril.
+- Apoie os pés no chão, joelhos dobrados.
+- Empurre pelos calcanhares e suba o quadril até o corpo ficar reto.
+- Contraia o glúteo e desça devagar.
+
+@ Barbell Glute Bridge
+en: Barbell glute bridge
+- Lie on the floor with a padded bar over your hips.
+- Bend your knees, feet flat.
+- Push through your heels and lift your hips.
+- Squeeze your glutes, then lower slowly.
+pt: Ponte de glúteo com barra
+- Deite no chão com a barra acolchoada sobre o quadril.
+- Dobre os joelhos, pés no chão.
+- Empurre pelos calcanhares e suba o quadril.
+- Contraia o glúteo e desça devagar.
+
+@ Hip Extension with Bands
+en: Band kickback
+- Loop a band around one ankle and anchor it low in front of you.
+- Hold something for balance.
+- Keep your leg straight and push it back.
+- Return slowly. Switch legs after the set.
+pt: Extensão de quadril com elástico
+- Prenda o elástico em um tornozelo e ancore embaixo, à sua frente.
+- Segure em algo para se equilibrar.
+- Com a perna esticada, leve-a para trás.
+- Volte devagar. Troque de perna ao fim da série.
+
+@ Physioball Hip Bridge
+en: Ball hip bridge
+- Rest your upper back on an exercise ball, feet flat on the floor.
+- Let your hips sink toward the floor.
+- Push through your heels until your body is flat like a table.
+- Lower slowly.
+pt: Ponte de quadril na bola
+- Apoie a parte de cima das costas na bola, pés no chão.
+- Deixe o quadril descer em direção ao chão.
+- Empurre pelos calcanhares até o corpo ficar reto como uma mesa.
+- Desça devagar.
+
+@ Pull Through
+en: Cable pull-through
+- Stand facing away from a low pulley, rope between your legs.
+- Hinge at your hips and let the rope pull your hands back.
+- Push your hips forward to stand up tall.
+- Keep your back flat throughout.
+pt: Pull-through na polia
+- Fique de costas para a polia baixa, com a corda entre as pernas.
+- Incline o quadril para trás, deixando a corda puxar as mãos.
+- Empurre o quadril para frente até ficar ereto.
+- Mantenha as costas retas o tempo todo.
+
+@ Romanian Deadlift
+en: Romanian deadlift
+- Stand holding a barbell at your thighs.
+- Soften your knees and push your hips back.
+- Slide the bar down your legs until you feel your hamstrings stretch.
+- Squeeze your glutes to stand back up. Keep your back flat.
+pt: Levantamento terra romeno
+- Fique em pé segurando a barra na altura das coxas.
+- Dobre levemente os joelhos e leve o quadril para trás.
+- Desça a barra rente às pernas até sentir o posterior alongar.
+- Contraia o glúteo para subir. Mantenha as costas retas.
+
+@ Stiff-Legged Dumbbell Deadlift
+en: Dumbbell stiff-leg deadlift
+- Stand holding dumbbells in front of your thighs.
+- Keep your knees almost straight.
+- Push your hips back and lower the weights down your legs.
+- Stand back up. Keep your back flat.
+pt: Stiff com halteres
+- Fique em pé com os halteres à frente das coxas.
+- Mantenha os joelhos quase esticados.
+- Leve o quadril para trás e desça os halteres rente às pernas.
+- Suba de volta. Mantenha as costas retas.
+
+@ Stiff-Legged Barbell Deadlift
+en: Barbell stiff-leg deadlift
+- Stand holding a barbell at your thighs.
+- Keep your knees almost straight.
+- Hinge at your hips and lower the bar until you feel a stretch.
+- Stand back up. Keep your back flat.
+pt: Stiff com barra
+- Fique em pé segurando a barra na altura das coxas.
+- Mantenha os joelhos quase esticados.
+- Incline o quadril e desça a barra até sentir alongar.
+- Suba de volta. Mantenha as costas retas.
+
+@ Good Morning
+en: Good morning
+- Rest a light barbell across your upper back.
+- Soften your knees.
+- Push your hips back and lean forward until your back is nearly parallel to the floor.
+- Stand back up. Keep your back flat.
+pt: Bom dia
+- Apoie uma barra leve na parte de cima das costas.
+- Dobre levemente os joelhos.
+- Leve o quadril para trás e incline o tronco até quase ficar paralelo ao chão.
+- Suba de volta. Mantenha as costas retas.
+
+@ Band Good Morning
+en: Band good morning
+- Stand on a band and loop the other end behind your neck.
+- Soften your knees.
+- Push your hips back and lean forward.
+- Stand back up. Keep your back flat.
+pt: Bom dia com elástico
+- Pise no elástico e passe a outra ponta por trás do pescoço.
+- Dobre levemente os joelhos.
+- Leve o quadril para trás e incline o tronco.
+- Suba de volta. Mantenha as costas retas.
+
+@ Kettlebell One-Legged Deadlift
+en: Single-leg kettlebell deadlift
+- Stand on one leg holding a kettlebell in the opposite hand.
+- Hinge forward, lifting your free leg behind you.
+- Lower the kettlebell toward the floor.
+- Stand back up. Switch sides after the set.
+pt: Terra unilateral com kettlebell
+- Fique em uma perna, com o kettlebell na mão oposta.
+- Incline o tronco à frente, levando a perna livre para trás.
+- Desça o kettlebell em direção ao chão.
+- Suba de volta. Troque de lado ao fim da série.
+
+@ One-Arm Kettlebell Swings
+en: One-arm kettlebell swing
+- Stand with feet wide, a kettlebell in one hand.
+- Hinge and swing it back between your legs.
+- Snap your hips forward to swing it to chest height.
+- Let it fall back and repeat. Switch arms after the set.
+pt: Swing unilateral com kettlebell
+- Fique com os pés afastados e o kettlebell em uma mão.
+- Incline o quadril e leve o kettlebell para trás, entre as pernas.
+- Empurre o quadril para frente e balance até a altura do peito.
+- Deixe voltar e repita. Troque de braço ao fim da série.
+
+@ Lying Leg Curls
+en: Lying leg curl
+- Lie face down on the machine with the pad just above your heels.
+- Hold the handles.
+- Curl your heels toward your glutes.
+- Lower slowly.
+pt: Mesa flexora
+- Deite de barriga para baixo, com o apoio logo acima dos calcanhares.
+- Segure as alças.
+- Leve os calcanhares em direção ao glúteo.
+- Desça devagar.
+
+@ Seated Leg Curl
+en: Seated leg curl
+- Sit in the machine with the pad behind your lower legs.
+- Lock the thigh pad down.
+- Pull your heels down and back under the seat.
+- Return slowly.
+pt: Cadeira flexora
+- Sente na máquina com o apoio atrás das pernas.
+- Trave o apoio sobre as coxas.
+- Puxe os calcanhares para baixo e para trás.
+- Volte devagar.
+
+@ Standing Leg Curl
+en: Standing leg curl
+- Stand at the machine with the pad behind one ankle.
+- Hold on for balance.
+- Curl your heel up toward your glute.
+- Lower slowly. Switch legs after the set.
+pt: Flexora em pé
+- Fique na máquina com o apoio atrás de um tornozelo.
+- Segure para se equilibrar.
+- Leve o calcanhar em direção ao glúteo.
+- Desça devagar. Troque de perna ao fim da série.
+
+@ Ball Leg Curl
+en: Ball leg curl
+- Lie on your back with your heels on an exercise ball.
+- Lift your hips off the floor.
+- Pull the ball toward you with your heels.
+- Roll it back out, keeping your hips up.
+pt: Flexão de pernas na bola
+- Deite de costas com os calcanhares sobre a bola.
+- Tire o quadril do chão.
+- Puxe a bola em sua direção com os calcanhares.
+- Role de volta, mantendo o quadril no alto.
+
+@ Sumo Deadlift
+en: Sumo deadlift
+- Stand with feet wide and toes turned out, bar over your mid-foot.
+- Squat down and grip the bar inside your knees.
+- Push the floor away and stand up tall.
+- Lower the bar with control. Keep your back flat.
+pt: Levantamento terra sumô
+- Fique com os pés bem afastados e as pontas para fora, barra sobre o meio do pé.
+- Agache e segure a barra por dentro dos joelhos.
+- Empurre o chão e suba até ficar ereto.
+- Desça a barra com controle. Mantenha as costas retas.
+
+@ Glute Ham Raise
+en: Glute-ham raise
+- Set your feet in the machine with your knees on the pad.
+- Start upright with your body straight.
+- Lower your body forward slowly.
+- Pull yourself back up with your hamstrings.
+pt: Flexão nórdica na máquina
+- Prenda os pés na máquina com os joelhos no apoio.
+- Comece com o tronco ereto e o corpo reto.
+- Desça o corpo à frente devagar.
+- Volte puxando com o posterior da coxa.
+
+@ Reverse Hyperextension
+en: Reverse hyper
+- Lie face down on the machine with your hips at the edge.
+- Hold the handles and let your legs hang.
+- Lift your legs until they're in line with your body.
+- Lower slowly.
+pt: Hiperextensão reversa
+- Deite de barriga para baixo com o quadril na borda da máquina.
+- Segure as alças e deixe as pernas penduradas.
+- Suba as pernas até alinhar com o corpo.
+- Desça devagar.
+
+@ Barbell Deadlift
+en: Deadlift
+- Stand with the bar over your mid-foot, feet hip-width.
+- Bend down and grip the bar just outside your knees.
+- Flatten your back, then push the floor away to stand up.
+- Lower the bar along your legs with control.
+pt: Levantamento terra
+- Fique com a barra sobre o meio do pé, pés na largura do quadril.
+- Abaixe e segure a barra logo por fora dos joelhos.
+- Deixe as costas retas e empurre o chão para subir.
+- Desça a barra rente às pernas, com controle.
+
+@ Pullups
+en: Pull-up
+- Hang from a bar, hands a bit wider than your shoulders, palms forward.
+- Pull your shoulders down and back.
+- Pull up until your chin passes the bar.
+- Lower slowly until your arms are straight.
+pt: Barra fixa
+- Fique pendurado na barra, mãos um pouco mais abertas que os ombros, palmas para frente.
+- Puxe os ombros para baixo e para trás.
+- Suba até o queixo passar da barra.
+- Desça devagar até esticar os braços.
+
+@ Chin-Up
+en: Chin-up
+- Hang from a bar with palms facing you, hands shoulder-width.
+- Pull up until your chin passes the bar.
+- Keep your body still. Don't swing.
+- Lower slowly.
+pt: Barra supinada
+- Fique pendurado na barra, palmas viradas para você, mãos na largura dos ombros.
+- Suba até o queixo passar da barra.
+- Mantenha o corpo parado, sem balançar.
+- Desça devagar.
+
+@ Wide-Grip Lat Pulldown
+en: Wide-grip lat pulldown
+- Sit with your thighs under the pads and grip the bar wide.
+- Lean back slightly.
+- Pull the bar down to your upper chest.
+- Let it rise slowly until your arms are straight.
+pt: Puxada frontal aberta
+- Sente com as coxas sob os apoios e segure a barra bem aberta.
+- Incline o tronco um pouco para trás.
+- Puxe a barra até a parte de cima do peito.
+- Deixe subir devagar até esticar os braços.
+
+@ Close-Grip Front Lat Pulldown
+en: Close-grip lat pulldown
+- Sit at the pulldown and grip the bar with hands close together.
+- Lean back slightly.
+- Pull the bar down to your upper chest.
+- Return slowly.
+pt: Puxada frontal fechada
+- Sente na máquina e segure a barra com as mãos próximas.
+- Incline o tronco um pouco para trás.
+- Puxe a barra até a parte de cima do peito.
+- Volte devagar.
+
+@ V-Bar Pulldown
+en: V-bar pulldown
+- Attach a V-handle and sit at the pulldown.
+- Lean back slightly.
+- Pull the handle down to your upper chest.
+- Return slowly.
+pt: Puxada com triângulo
+- Prenda o triângulo e sente na máquina.
+- Incline o tronco um pouco para trás.
+- Puxe a alça até a parte de cima do peito.
+- Volte devagar.
+
+@ Underhand Cable Pulldowns
+en: Underhand pulldown
+- Sit at the pulldown and grip the bar palms toward you, shoulder-width.
+- Lean back slightly.
+- Pull the bar down to your upper chest.
+- Return slowly.
+pt: Puxada supinada
+- Sente na máquina e segure a barra com as palmas para você, na largura dos ombros.
+- Incline o tronco um pouco para trás.
+- Puxe a barra até a parte de cima do peito.
+- Volte devagar.
+
+@ Straight-Arm Pulldown
+en: Straight-arm pulldown
+- Stand facing a high pulley, holding a bar with straight arms.
+- Hinge forward slightly.
+- Push the bar down to your thighs, keeping your arms straight.
+- Let it rise slowly to eye level.
+pt: Pulldown com braços estendidos
+- Fique de frente para a polia alta, segurando a barra com os braços esticados.
+- Incline o tronco um pouco à frente.
+- Empurre a barra até as coxas, sem dobrar os braços.
+- Deixe subir devagar até a altura dos olhos.
+
+@ Seated Cable Rows
+en: Seated cable row
+- Sit with your feet on the platform and knees slightly bent.
+- Hold the handle with straight arms and a straight back.
+- Pull it to your stomach, squeezing your shoulder blades together.
+- Let it return slowly.
+pt: Remada baixa
+- Sente com os pés na plataforma e joelhos levemente dobrados.
+- Segure a alça com braços esticados e costas retas.
+- Puxe até o abdômen, juntando as escápulas.
+- Volte devagar.
+
+@ Inverted Row
+en: Inverted row
+- Lie under a low bar or sturdy table and grip the edge.
+- Keep your body straight, heels on the floor.
+- Pull your chest up to the bar.
+- Lower slowly. Bend your knees to make it easier.
+pt: Remada invertida
+- Deite sob uma barra baixa ou mesa firme e segure a borda.
+- Mantenha o corpo reto, com os calcanhares no chão.
+- Puxe o peito até a barra.
+- Desça devagar. Dobre os joelhos para facilitar.
+
+@ Bent Over Barbell Row
+en: Bent-over barbell row
+- Hold a barbell, hinge forward until your back is nearly flat.
+- Let the bar hang below your shoulders.
+- Pull it to your lower ribs.
+- Lower slowly. Keep your back flat.
+pt: Remada curvada com barra
+- Segure a barra e incline o tronco até as costas ficarem quase paralelas ao chão.
+- Deixe a barra pendurada abaixo dos ombros.
+- Puxe até as costelas de baixo.
+- Desça devagar. Mantenha as costas retas.
+
+@ Reverse Grip Bent-Over Rows
+en: Underhand barbell row
+- Hold a barbell with palms facing forward and hinge forward.
+- Keep your back flat.
+- Pull the bar to your stomach.
+- Lower slowly.
+pt: Remada curvada supinada
+- Segure a barra com as palmas para frente e incline o tronco.
+- Mantenha as costas retas.
+- Puxe a barra até o abdômen.
+- Desça devagar.
+
+@ T-Bar Row with Handle
+en: T-bar row
+- Straddle the bar and grip the handle.
+- Hinge forward with a flat back.
+- Pull the handle to your chest.
+- Lower slowly.
+pt: Remada cavalinho
+- Fique com a barra entre as pernas e segure a alça.
+- Incline o tronco com as costas retas.
+- Puxe a alça até o peito.
+- Desça devagar.
+
+@ One-Arm Dumbbell Row
+en: One-arm dumbbell row
+- Put one knee and hand on a bench, back flat.
+- Hold a dumbbell in your free hand, arm straight.
+- Pull it up to your hip, elbow close to your body.
+- Lower slowly. Switch arms after the set.
+pt: Remada unilateral (serrote)
+- Apoie um joelho e uma mão no banco, costas retas.
+- Segure o halter com a mão livre, braço esticado.
+- Puxe até o quadril, cotovelo perto do corpo.
+- Desça devagar. Troque de braço ao fim da série.
+
+@ Bent Over Two-Dumbbell Row
+en: Bent-over dumbbell row
+- Hold a dumbbell in each hand and hinge forward with a flat back.
+- Let your arms hang straight.
+- Pull both weights to your hips.
+- Lower slowly.
+pt: Remada curvada com halteres
+- Segure um halter em cada mão e incline o tronco com as costas retas.
+- Deixe os braços pendurados.
+- Puxe os halteres até o quadril.
+- Desça devagar.
+
+@ Dumbbell Incline Row
+en: Chest-supported dumbbell row
+- Lie face down on an incline bench with a dumbbell in each hand.
+- Let your arms hang straight.
+- Pull the weights up, squeezing your shoulder blades.
+- Lower slowly.
+pt: Remada com apoio no banco inclinado
+- Deite de barriga para baixo no banco inclinado, com um halter em cada mão.
+- Deixe os braços pendurados.
+- Puxe os halteres, juntando as escápulas.
+- Desça devagar.
+
+@ One-Arm Kettlebell Row
+en: One-arm kettlebell row
+- Put one hand on a bench and hinge forward, back flat.
+- Hold a kettlebell in your free hand.
+- Pull it up to your hip.
+- Lower slowly. Switch arms after the set.
+pt: Remada unilateral com kettlebell
+- Apoie uma mão no banco e incline o tronco, costas retas.
+- Segure o kettlebell com a mão livre.
+- Puxe até o quadril.
+- Desça devagar. Troque de braço ao fim da série.
+
+@ Two-Arm Kettlebell Row
+en: Two-arm kettlebell row
+- Hold a kettlebell in each hand and hinge forward with a flat back.
+- Let your arms hang straight.
+- Pull both kettlebells to your stomach.
+- Lower slowly.
+pt: Remada com dois kettlebells
+- Segure um kettlebell em cada mão e incline o tronco com as costas retas.
+- Deixe os braços pendurados.
+- Puxe os kettlebells até o abdômen.
+- Desça devagar.
+
+@ Leverage High Row
+en: High row machine
+- Sit facing the machine and grip the handles above you.
+- Keep your chest against the pad.
+- Pull the handles down and back toward your chest.
+- Return slowly.
+pt: Remada alta articulada
+- Sente de frente para a máquina e segure as alças acima de você.
+- Mantenha o peito no apoio.
+- Puxe as alças para baixo e para trás, em direção ao peito.
+- Volte devagar.
+
+@ Scapular Pull-Up
+en: Scapular pull-up
+- Hang from a bar with straight arms.
+- Without bending your elbows, pull your shoulders down away from your ears.
+- Your body will rise a few centimeters.
+- Relax back to a full hang.
+pt: Barra escapular
+- Fique pendurado na barra com os braços esticados.
+- Sem dobrar os cotovelos, puxe os ombros para baixo, longe das orelhas.
+- O corpo vai subir alguns centímetros.
+- Relaxe de volta até ficar pendurado.

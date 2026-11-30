@@ -1,19 +1,17 @@
 import { useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import type { Equip, Goal, Level, Limit, Profile, Sex } from '../lib/types';
-import { ACTIVITY, bmi, bmiBand, calorieTarget, cautions, hrMax, hrZone, proteinG, round, tdee, waterL } from '../lib/calc';
+import { bmi, bmiBand, calorieTarget, cautions, hrMax, hrZone, proteinG, round, tdee, waterL } from '../lib/calc';
 import { generatePlan } from '../lib/generator';
-import { cacheImages, EQUIP_LABEL } from '../lib/exercises';
+import { cacheImages, equipName } from '../lib/exercises';
 import { plan, profile } from '../lib/store';
-import { editing, ExImg, fmt, Icon, tab, toast } from '../ui';
+import { dayName, fmt, lang, setLang, t, type Key, type Lang } from '../lib/i18n';
+import { editing, ExImg, Icon, tab, toast } from '../ui';
 
 const DEFAULT: Profile = {
   name: '', sex: 'x', age: 30, heightCm: 172, weightKg: 75, activity: 1,
   goal: 'fit', level: 0, equipment: [], days: [0, 2, 4], minutes: 30, limits: [],
 };
-
-const WEEK = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
-const WEEK_FULL = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 
 function Option(props: { on: boolean; onClick: () => void; title: string; hint?: string; icon?: ComponentChildren }) {
   return (
@@ -33,12 +31,12 @@ function NumberField(p: { value: number; min: number; max: number; step: number;
   return (
     <div class="number-field">
       <div class="nf-row">
-        <button class="nf-btn" onClick={() => set(p.value - p.step)} aria-label={`Decrease ${p.label}`}>−</button>
+        <button class="nf-btn" onClick={() => set(p.value - p.step)} aria-label={t('decrease', p.label)}>−</button>
         <div class="nf-val" aria-live="polite">
-          <span class="big-num">{p.step < 1 ? p.value.toFixed(1) : p.value}</span>
+          <span class="big-num">{fmt(p.value, p.step < 1 ? 1 : 0)}</span>
           <span class="unit">{p.unit}</span>
         </div>
-        <button class="nf-btn" onClick={() => set(p.value + p.step)} aria-label={`Increase ${p.label}`}>+</button>
+        <button class="nf-btn" onClick={() => set(p.value + p.step)} aria-label={t('increase', p.label)}>+</button>
       </div>
       <input
         type="range" min={p.min} max={p.max} step={p.step} value={p.value} aria-label={p.label}
@@ -49,30 +47,41 @@ function NumberField(p: { value: number; min: number; max: number; step: number;
   );
 }
 
+/** EN / PT switch, used on the welcome screen and the Body tab. */
+export function LangSwitch({ compact = false }: { compact?: boolean }) {
+  const opts: [Lang, string][] = compact ? [['en', 'EN'], ['pt', 'PT']] : [['en', 'English'], ['pt', 'Português (Brasil)']];
+  return (
+    <div class={`seg ${compact ? 'compact' : 'two'}`} role="radiogroup" aria-label={t('language')}>
+      {opts.map(([v, label]) => (
+        <button key={v} role="radio" aria-checked={lang.value === v} class={lang.value === v ? 'on' : ''} lang={v === 'pt' ? 'pt-BR' : 'en'}
+          onClick={() => setLang(v)}>{label}</button>
+      ))}
+    </div>
+  );
+}
+
 export function Results({ p }: { p: Profile }) {
   const b = bmi(p);
   const z2 = hrZone(p, 0.6, 0.7);
   const warn = cautions(p);
+  const perKg = p.goal === 'muscle' || p.goal === 'lose' ? 1.6 : 1.2;
   return (
     <>
       <div class="stats">
-        <div class="stat"><div class="k">BMI</div><div class="v">{b.toFixed(1)}</div><div class="s">{bmiBand(b)}</div></div>
-        <div class="stat"><div class="k">Daily energy</div><div class="v">{fmt(round(tdee(p), 10))}<small>kcal</small></div><div class="s">What you burn on a normal day</div></div>
-        <div class="stat"><div class="k">Calorie target</div><div class="v">{fmt(round(calorieTarget(p), 10))}<small>kcal</small></div><div class="s">{p.goal === 'lose' ? 'About 20% under, to lose fat' : p.goal === 'muscle' ? 'About 10% over, to build muscle' : 'Matches what you burn'}</div></div>
-        <div class="stat"><div class="k">Protein</div><div class="v">{Math.round(proteinG(p))}<small>g/day</small></div><div class="s">{p.goal === 'muscle' || p.goal === 'lose' ? '1.6 g per kg' : '1.2 g per kg'}</div></div>
-        <div class="stat"><div class="k">Water</div><div class="v">{waterL(p).toFixed(1)}<small>L/day</small></div><div class="s">35 ml per kg</div></div>
-        <div class="stat"><div class="k">Max heart rate</div><div class="v">{Math.round(hrMax(p))}<small>bpm</small></div><div class="s">Easy cardio zone {z2[0]}–{z2[1]} bpm</div></div>
+        <div class="stat"><div class="k">{t('stat.bmi')}</div><div class="v">{fmt(b, 1)}</div><div class="s">{t(`bmi.${bmiBand(b)}` as Key)}</div></div>
+        <div class="stat"><div class="k">{t('stat.energy')}</div><div class="v">{fmt(round(tdee(p), 10))}<small>kcal</small></div><div class="s">{t('stat.energy.sub')}</div></div>
+        <div class="stat"><div class="k">{t('stat.target')}</div><div class="v">{fmt(round(calorieTarget(p), 10))}<small>kcal</small></div><div class="s">{t(p.goal === 'lose' ? 'stat.target.lose' : p.goal === 'muscle' ? 'stat.target.muscle' : 'stat.target.keep')}</div></div>
+        <div class="stat"><div class="k">{t('stat.protein')}</div><div class="v">{fmt(proteinG(p))}<small>{t('unit.gday')}</small></div><div class="s">{t('stat.protein.sub', fmt(perKg, 1))}</div></div>
+        <div class="stat"><div class="k">{t('stat.water')}</div><div class="v">{fmt(waterL(p), 1)}<small>{t('unit.lday')}</small></div><div class="s">{t('stat.water.sub')}</div></div>
+        <div class="stat"><div class="k">{t('stat.hr')}</div><div class="v">{fmt(hrMax(p))}<small>bpm</small></div><div class="s">{t('stat.hr.sub', z2[0], z2[1])}</div></div>
       </div>
       {warn.length > 0 && (
         <div class="note">
-          <b>Check with a doctor before you start</b>
-          {warn.join(' ')} The plan keeps things low-impact, but a quick check-up is worth it.
+          <b>{t('caution.title')}</b>
+          {warn.map((k) => t(k)).join(' ')} {t('caution.tail')}
         </div>
       )}
-      <p class="fine">
-        Estimates from standard formulas (Mifflin-St Jeor for energy, Tanaka for heart rate). They describe an average person with
-        your numbers, not you specifically, and they aren't medical advice.
-      </p>
+      <p class="fine">{t('results.fine')}</p>
     </>
   );
 }
@@ -89,106 +98,97 @@ export function Wizard() {
     plan.value = next;
     editing.value = false;
     tab.value = 'today';
-    toast(profile.value?.name ? `Your plan is ready, ${p.name}` : 'Your plan is ready');
+    toast(t('toast.planReady', p.name));
     cacheImages(next.week.flatMap((d) => d.items.map((i) => i.ex)).concat('Trail_Running_Walking'));
   };
 
   const steps: { q: string; hint?: string; body: ComponentChildren; ok?: boolean; cta?: string; action?: () => void }[] = [
     {
-      q: 'Daily quests built around your body',
-      hint: 'Answer a few questions and you get a weekly training plan plus small daily habits. Everything stays on this phone.',
+      q: t('wiz.welcome.q'),
+      hint: t('wiz.welcome.hint'),
       body: (
         <>
           <div class="collage" aria-hidden="true">
-            <div><ExImg id="Dumbbell_Shoulder_Press" /><span class="tag"><Icon.check /> Shoulder press</span></div>
-            <div><ExImg id="Trail_Running_Walking" /><span class="tag"><Icon.check /> Walk</span></div>
-            <div><ExImg id="Cat_Stretch" /><span class="tag"><Icon.check /> Stretch</span></div>
+            <div><ExImg id="Dumbbell_Shoulder_Press" /><span class="tag"><Icon.check /> {t('wiz.collage.press')}</span></div>
+            <div><ExImg id="Trail_Running_Walking" /><span class="tag"><Icon.check /> {t('wiz.collage.walk')}</span></div>
+            <div><ExImg id="Cat_Stretch" /><span class="tag"><Icon.check /> {t('wiz.collage.stretch')}</span></div>
           </div>
-          <div class="label">What should we call you?</div>
-          <input class="text-input" placeholder="Your name (optional)" value={p.name} maxLength={24}
+          <div class="label">{t('wiz.name.label')}</div>
+          <input class="text-input" placeholder={t('wiz.name.placeholder')} value={p.name} maxLength={24}
             onInput={(e) => up({ name: (e.target as HTMLInputElement).value })} />
         </>
       ),
-      cta: 'Start',
+      cta: t('wiz.welcome.cta'),
     },
     {
-      q: 'Which formula fits you?',
-      hint: 'Only used to estimate how many calories you burn.',
+      q: t('wiz.sex.q'),
+      hint: t('wiz.sex.hint'),
       body: (
         <div class="options">
-          {([['m', 'Male'], ['f', 'Female'], ['x', 'Prefer not to say', 'We average both formulas']] as [Sex, string, string?][]).map(([v, t, h]) => (
-            <Option key={v} on={p.sex === v} onClick={() => up({ sex: v })} title={t} hint={h} />
+          {(['m', 'f', 'x'] as Sex[]).map((v) => (
+            <Option key={v} on={p.sex === v} onClick={() => up({ sex: v })} title={t(`sex.${v}`)} hint={v === 'x' ? t('sex.x.hint') : undefined} />
           ))}
         </div>
       ),
     },
-    { q: 'How old are you?', body: <NumberField label="age" value={p.age} min={14} max={90} step={1} unit="years" onChange={(age) => up({ age })} /> },
-    { q: 'How tall are you?', body: <NumberField label="height" value={p.heightCm} min={130} max={215} step={1} unit="cm" onChange={(heightCm) => up({ heightCm })} /> },
-    { q: 'What do you weigh?', hint: 'Use your morning weight if you know it.', body: <NumberField label="weight" value={p.weightKg} min={35} max={200} step={0.5} unit="kg" onChange={(weightKg) => up({ weightKg })} /> },
+    { q: t('wiz.age.q'), body: <NumberField label={t('wiz.age.label')} value={p.age} min={14} max={90} step={1} unit={t('unit.years')} onChange={(age) => up({ age })} /> },
+    { q: t('wiz.height.q'), body: <NumberField label={t('wiz.height.label')} value={p.heightCm} min={130} max={215} step={1} unit="cm" onChange={(heightCm) => up({ heightCm })} /> },
+    { q: t('wiz.weight.q'), hint: t('wiz.weight.hint'), body: <NumberField label={t('wiz.weight.label')} value={p.weightKg} min={35} max={200} step={0.5} unit="kg" onChange={(weightKg) => up({ weightKg })} /> },
     {
-      q: 'How active is a normal day?',
+      q: t('wiz.activity.q'),
       body: (
         <div class="options">
-          {ACTIVITY.map((a, i) => (
-            <Option key={i} on={p.activity === i} onClick={() => up({ activity: i as Profile['activity'] })} title={a.label} hint={a.hint} />
-          ))}
-        </div>
-      ),
-    },
-    {
-      q: 'What are you training for?',
-      body: (
-        <div class="options">
-          {([
-            ['lose', 'Lose fat', 'Shorter rests, more reps, a cardio finisher', '🔥'],
-            ['muscle', 'Build muscle', 'Heavier sets of 8–12 with longer rests', '💪'],
-            ['fit', 'Get fit and move well', 'Balanced strength with daily mobility', '🌿'],
-            ['habit', 'Just build the habit', 'Short sessions that are easy to keep', '🌱'],
-          ] as [Goal, string, string, string][]).map(([v, t, h, i]) => (
-            <Option key={v} on={p.goal === v} onClick={() => up({ goal: v })} title={t} hint={h} icon={i} />
+          {([0, 1, 2, 3] as const).map((i) => (
+            <Option key={i} on={p.activity === i} onClick={() => up({ activity: i })} title={t(`activity.${i}`)} hint={t(`activity.${i}.hint`)} />
           ))}
         </div>
       ),
     },
     {
-      q: 'How much have you trained before?',
+      q: t('wiz.goal.q'),
       body: (
         <div class="options">
-          {([
-            [0, 'New or coming back', 'Simple moves, fewer sets'],
-            [1, 'Some experience', 'Comfortable with the basic lifts'],
-            [2, 'Experienced', 'Train regularly, know your form'],
-          ] as [Level, string, string][]).map(([v, t, h]) => (
-            <Option key={v} on={p.level === v} onClick={() => up({ level: v })} title={t} hint={h} />
+          {([['lose', '🔥'], ['muscle', '💪'], ['fit', '🌿'], ['habit', '🌱']] as [Goal, string][]).map(([v, i]) => (
+            <Option key={v} on={p.goal === v} onClick={() => up({ goal: v })} title={t(`goal.${v}`)} hint={t(`goal.${v}.hint`)} icon={i} />
           ))}
         </div>
       ),
     },
     {
-      q: 'What equipment do you have?',
-      hint: 'Bodyweight moves are always included. Pick everything you can use.',
+      q: t('wiz.level.q'),
+      body: (
+        <div class="options">
+          {([0, 1, 2] as Level[]).map((v) => (
+            <Option key={v} on={p.level === v} onClick={() => up({ level: v })} title={t(`level.${v}`)} hint={t(`level.${v}.hint`)} />
+          ))}
+        </div>
+      ),
+    },
+    {
+      q: t('wiz.equip.q'),
+      hint: t('wiz.equip.hint'),
       body: (
         <div class="options two">
           {(['bar', 'dumbbell', 'kettlebell', 'bands', 'barbell', 'gym', 'foam', 'ball'] as Equip[]).map((v) => (
-            <Option key={v} on={p.equipment.includes(v)} onClick={() => up({ equipment: toggle(p.equipment, v) })} title={EQUIP_LABEL[v]} />
+            <Option key={v} on={p.equipment.includes(v)} onClick={() => up({ equipment: toggle(p.equipment, v) })} title={equipName(v)} />
           ))}
         </div>
       ),
     },
     {
-      q: 'When can you train?',
-      hint: 'Pick your workout days. Walks and stretches show up every day.',
+      q: t('wiz.days.q'),
+      hint: t('wiz.days.hint'),
       ok: p.days.length >= 2,
       body: (
         <>
-          <div class="weekdays" role="group" aria-label="Training days">
-            {WEEK.map((d, i) => (
-              <button key={i} class={`wd ${p.days.includes(i) ? 'on' : ''}`} aria-pressed={p.days.includes(i)} aria-label={WEEK_FULL[i]}
-                onClick={() => up({ days: toggle(p.days, i).sort() })}>{d}</button>
+          <div class="weekdays" role="group" aria-label={t('wiz.days.label')}>
+            {Array.from({ length: 7 }, (_, i) => (
+              <button key={i} class={`wd ${p.days.includes(i) ? 'on' : ''}`} aria-pressed={p.days.includes(i)} aria-label={dayName(i, 'long')}
+                onClick={() => up({ days: toggle(p.days, i).sort() })}>{dayName(i, 'narrow').toUpperCase()}</button>
             ))}
           </div>
-          <p class="small muted" style={{ marginTop: 10 }}>{p.days.length < 2 ? 'Pick at least 2 days.' : `${p.days.length} workouts a week`}</p>
-          <div class="label">Minutes per workout</div>
+          <p class="small muted" style={{ marginTop: 10 }}>{p.days.length < 2 ? t('wiz.days.min') : t('wiz.days.count', p.days.length)}</p>
+          <div class="label">{t('wiz.minutes')}</div>
           <div class="seg">
             {([15, 30, 45, 60] as const).map((m) => (
               <button key={m} class={p.minutes === m ? 'on' : ''} onClick={() => up({ minutes: m })}>{m}</button>
@@ -198,47 +198,49 @@ export function Wizard() {
       ),
     },
     {
-      q: 'Anything to go easy on?',
-      hint: 'Moves that load these areas are left out of your plan.',
+      q: t('wiz.limits.q'),
+      hint: t('wiz.limits.hint'),
       body: (
         <div class="options two">
-          {([['knees', 'Knees'], ['back', 'Lower back'], ['shoulders', 'Shoulders'], ['wrists', 'Wrists']] as [Limit, string][]).map(([v, t]) => (
-            <Option key={v} on={p.limits.includes(v)} onClick={() => up({ limits: toggle(p.limits, v) })} title={t} />
+          {(['knees', 'back', 'shoulders', 'wrists'] as Limit[]).map((v) => (
+            <Option key={v} on={p.limits.includes(v)} onClick={() => up({ limits: toggle(p.limits, v) })} title={t(`limit.${v}`)} />
           ))}
         </div>
       ),
-      cta: p.limits.length ? 'Continue' : 'Nothing, continue',
+      cta: p.limits.length ? t('continue') : t('wiz.limits.none'),
     },
     {
-      q: p.name ? `Your numbers, ${p.name}` : 'Your numbers',
+      q: t('wiz.results.q', p.name),
       body: <Results p={p} />,
-      cta: profile.value ? 'Rebuild my plan' : 'Build my plan',
+      cta: profile.value ? t('wiz.rebuild') : t('wiz.build'),
       action: build,
     },
   ];
 
   const cur = steps[step];
   const next = () => (cur.action ? cur.action() : setStep(step + 1));
-  const back = () => (step > 0 && !(profile.value && step === 1) ? setStep(step - 1) : profile.value && (editing.value = false));
+  const canCancel = !!profile.value && step === 1;
+  const back = () => (canCancel ? (editing.value = false) : step > 0 && setStep(step - 1));
 
   return (
     <div class="app wiz">
       <div class="wiz-top">
         {(step > 0 || profile.value) && (
-          <button class="wiz-back" onClick={back} aria-label={profile.value && step === 1 ? 'Cancel' : 'Back'}>
-            {profile.value && step === 1 ? <Icon.close /> : <Icon.back />}
+          <button class="wiz-back" onClick={back} aria-label={canCancel ? t('cancel') : t('back')}>
+            {canCancel ? <Icon.close /> : <Icon.back />}
           </button>
         )}
-        {step > 0 && <div class="wiz-progress"><i style={{ width: `${(step / (steps.length - 1)) * 100}%` }} /></div>}
+        {step > 0
+          ? <div class="wiz-progress"><i style={{ width: `${(step / (steps.length - 1)) * 100}%` }} /></div>
+          : <div style={{ marginLeft: 'auto' }}><LangSwitch compact /></div>}
       </div>
       <div class="wiz-body" key={step}>
         <h1 class="wiz-q">{cur.q}</h1>
-        {cur.hint && <p class="wiz-hint">{cur.hint}</p>}
-        {!cur.hint && <div style={{ height: 18 }} />}
+        {cur.hint ? <p class="wiz-hint">{cur.hint}</p> : <div style={{ height: 18 }} />}
         {cur.body}
       </div>
       <div class="wiz-foot">
-        <button class="btn" disabled={cur.ok === false} onClick={next}>{cur.cta ?? 'Continue'}</button>
+        <button class="btn" disabled={cur.ok === false} onClick={next}>{cur.cta ?? t('continue')}</button>
       </div>
     </div>
   );

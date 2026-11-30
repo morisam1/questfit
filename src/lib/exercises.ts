@@ -1,5 +1,8 @@
 import type { Exercise } from './types';
 import data from '../data/exercises.json';
+import textEn from '../data/text-en.json';
+import textPt from '../data/text-pt.json';
+import { lang, t, type Key } from './i18n';
 
 export const EXERCISES = data as Exercise[];
 const byId = new Map(EXERCISES.map((e) => [e.id, e]));
@@ -32,15 +35,12 @@ export async function cacheImages(ids: string[]) {
   }
 }
 
-const MUSCLE_LABEL: Record<string, string> = {
-  abdominals: 'Abs', abductors: 'Outer thighs', adductors: 'Inner thighs', biceps: 'Biceps',
-  calves: 'Calves', chest: 'Chest', forearms: 'Forearms', glutes: 'Glutes', hamstrings: 'Hamstrings',
-  lats: 'Lats', 'lower back': 'Lower back', 'middle back': 'Mid back', neck: 'Neck',
-  quadriceps: 'Quads', shoulders: 'Shoulders', traps: 'Traps', triceps: 'Triceps',
-};
-export const muscle = (m: string) => MUSCLE_LABEL[m] ?? m;
+const TEXT: Record<string, Record<string, string[]>> = { en: textEn, pt: textPt };
 
-export const EQUIP_LABEL: Record<string, string> = {
-  body: 'Bodyweight', bar: 'Pull-up bar', dumbbell: 'Dumbbells', kettlebell: 'Kettlebell', bands: 'Bands',
-  barbell: 'Barbell', gym: 'Gym machines', foam: 'Foam roller', ball: 'Exercise ball',
-};
+/** Exercise name in the current language. */
+export const exName = (id: string) => TEXT[lang.value][id]?.[0] ?? id.replace(/_/g, ' ');
+/** Short how-to steps in the current language. */
+export const exSteps = (id: string) => TEXT[lang.value][id]?.slice(1) ?? [];
+
+export const muscle = (m: string) => t(`m.${m}` as Key);
+export const equipName = (q: string) => t(`eq.${q}` as Key);

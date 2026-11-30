@@ -1,0 +1,827 @@
+@ Bodyweight Squat
+en: Bodyweight squat
+- Stand with feet shoulder-width apart, toes slightly out.
+- Push your hips back and bend your knees.
+- Go as low as you can with your heels down and chest up.
+- Push through your feet to stand up.
+pt: Agachamento livre
+- Fique com os pés na largura dos ombros, pontas um pouco para fora.
+- Leve o quadril para trás e dobre os joelhos.
+- Desça o máximo que puder, com os calcanhares no chão e o peito erguido.
+- Empurre o chão para subir.
+
+@ Bodyweight Walking Lunge
+en: Walking lunge
+- Stand tall with your hands on your hips.
+- Take a long step forward and lower your back knee toward the floor.
+- Push off your front foot and step the back leg forward.
+- Keep walking, alternating legs.
+pt: Passada andando
+- Fique em pé com as mãos na cintura.
+- Dê um passo longo à frente e desça o joelho de trás em direção ao chão.
+- Empurre com o pé da frente e traga a perna de trás para frente.
+- Continue andando, alternando as pernas.
+
+@ Split Squat with Dumbbells
+en: Dumbbell split squat
+- Hold dumbbells and stand in a long stride, back heel up.
+- Lower your back knee straight down toward the floor.
+- Keep your front heel down and chest up.
+- Push back up. Switch legs after the set.
+pt: Afundo estático com halteres
+- Segure os halteres e fique com uma perna à frente e outra atrás, calcanhar de trás erguido.
+- Desça o joelho de trás em direção ao chão.
+- Mantenha o calcanhar da frente apoiado e o peito erguido.
+- Suba de volta. Troque de perna ao fim da série.
+
+@ Dumbbell Squat
+en: Dumbbell squat
+- Stand holding dumbbells at your sides.
+- Push your hips back and bend your knees.
+- Squat until your thighs are about parallel to the floor.
+- Stand back up.
+pt: Agachamento com halteres
+- Fique em pé com os halteres ao lado do corpo.
+- Leve o quadril para trás e dobre os joelhos.
+- Desça até as coxas ficarem quase paralelas ao chão.
+- Suba de volta.
+
+@ Dumbbell Lunges
+en: Dumbbell lunge
+- Stand holding dumbbells at your sides.
+- Step forward and lower your back knee toward the floor.
+- Push off the front foot to return.
+- Alternate legs.
+pt: Afundo com halteres
+- Fique em pé com os halteres ao lado do corpo.
+- Dê um passo à frente e desça o joelho de trás em direção ao chão.
+- Empurre com o pé da frente para voltar.
+- Alterne as pernas.
+
+@ Dumbbell Rear Lunge
+en: Dumbbell reverse lunge
+- Stand holding dumbbells at your sides.
+- Step back and lower your back knee toward the floor.
+- Push through your front foot to stand up.
+- Alternate legs.
+pt: Afundo para trás com halteres
+- Fique em pé com os halteres ao lado do corpo.
+- Dê um passo para trás e desça o joelho em direção ao chão.
+- Empurre com o pé da frente para subir.
+- Alterne as pernas.
+
+@ Dumbbell Step Ups
+en: Dumbbell step-up
+- Stand facing a sturdy bench, holding dumbbells.
+- Step up with one foot and stand tall.
+- Step down with the same foot.
+- Alternate legs.
+pt: Subida no banco com halteres
+- Fique de frente para um banco firme, segurando os halteres.
+- Suba com um pé e fique ereto.
+- Desça com o mesmo pé.
+- Alterne as pernas.
+
+@ Plie Dumbbell Squat
+en: Sumo dumbbell squat
+- Stand with feet wide and toes turned out.
+- Hold one dumbbell with both hands between your legs.
+- Squat straight down, knees following your toes.
+- Stand back up.
+pt: Agachamento sumô com halter
+- Fique com os pés bem afastados e as pontas para fora.
+- Segure um halter com as duas mãos entre as pernas.
+- Agache reto para baixo, joelhos na direção dos pés.
+- Suba de volta.
+
+@ Goblet Squat
+en: Goblet squat
+- Hold a kettlebell or dumbbell against your chest.
+- Stand with feet shoulder-width apart.
+- Squat down, keeping your elbows inside your knees.
+- Stand back up, chest tall.
+pt: Agachamento goblet
+- Segure um kettlebell ou halter junto ao peito.
+- Fique com os pés na largura dos ombros.
+- Agache com os cotovelos por dentro dos joelhos.
+- Suba de volta, com o peito erguido.
+
+@ Front Squats With Two Kettlebells
+en: Double kettlebell front squat
+- Hold two kettlebells at your shoulders, elbows in.
+- Stand with feet shoulder-width apart.
+- Squat down with your chest up.
+- Stand back up.
+pt: Agachamento frontal com dois kettlebells
+- Segure dois kettlebells na altura dos ombros, cotovelos fechados.
+- Fique com os pés na largura dos ombros.
+- Agache com o peito erguido.
+- Suba de volta.
+
+@ Barbell Squat
+en: Barbell back squat
+- Rest the bar on your upper back and step out of the rack.
+- Stand with feet shoulder-width apart.
+- Squat until your thighs are about parallel to the floor.
+- Drive up through your whole foot.
+pt: Agachamento com barra
+- Apoie a barra na parte de cima das costas e saia do suporte.
+- Fique com os pés na largura dos ombros.
+- Agache até as coxas ficarem quase paralelas ao chão.
+- Suba empurrando com o pé inteiro.
+
+@ Barbell Full Squat
+en: Deep barbell squat
+- Rest the bar on your upper back and step out.
+- Squat as deep as you can with your back flat and heels down.
+- Keep your knees in line with your toes.
+- Drive back up.
+pt: Agachamento profundo com barra
+- Apoie a barra nas costas e saia do suporte.
+- Agache o mais fundo que conseguir, costas retas e calcanhares no chão.
+- Mantenha os joelhos alinhados aos pés.
+- Suba de volta.
+
+@ Front Barbell Squat
+en: Front squat
+- Rest the bar on the front of your shoulders, elbows high.
+- Stand with feet shoulder-width apart.
+- Squat down, keeping your chest up.
+- Stand back up.
+pt: Agachamento frontal com barra
+- Apoie a barra na frente dos ombros, cotovelos altos.
+- Fique com os pés na largura dos ombros.
+- Agache mantendo o peito erguido.
+- Suba de volta.
+
+@ Wide Stance Barbell Squat
+en: Wide-stance squat
+- Rest the bar on your upper back.
+- Stand with feet wider than your shoulders, toes out.
+- Squat down, pushing your knees out.
+- Stand back up.
+pt: Agachamento aberto com barra
+- Apoie a barra na parte de cima das costas.
+- Fique com os pés mais abertos que os ombros, pontas para fora.
+- Agache, abrindo os joelhos.
+- Suba de volta.
+
+@ Box Squat
+en: Box squat
+- Set a box or bench behind you at knee height.
+- With a bar on your back, sit back until you touch the box.
+- Pause briefly without relaxing.
+- Drive back up.
+pt: Agachamento no banco
+- Coloque uma caixa ou banco atrás de você, na altura dos joelhos.
+- Com a barra nas costas, sente para trás até tocar no banco.
+- Pause rápido, sem relaxar.
+- Suba de volta.
+
+@ Barbell Lunge
+en: Barbell lunge
+- Rest a bar on your upper back.
+- Step forward and lower your back knee toward the floor.
+- Push off your front foot to return.
+- Alternate legs.
+pt: Afundo com barra
+- Apoie a barra na parte de cima das costas.
+- Dê um passo à frente e desça o joelho de trás em direção ao chão.
+- Empurre com o pé da frente para voltar.
+- Alterne as pernas.
+
+@ Barbell Walking Lunge
+en: Barbell walking lunge
+- Rest a bar on your upper back.
+- Step forward into a lunge.
+- Bring your back leg through into the next step.
+- Keep walking, alternating legs.
+pt: Passada com barra
+- Apoie a barra na parte de cima das costas.
+- Dê um passo à frente na posição de afundo.
+- Traga a perna de trás para o próximo passo.
+- Continue andando, alternando as pernas.
+
+@ Barbell Step Ups
+en: Barbell step-up
+- Rest a bar on your upper back and face a sturdy bench.
+- Step up with one foot and stand tall.
+- Step back down.
+- Alternate legs.
+pt: Subida no banco com barra
+- Apoie a barra nas costas e fique de frente para um banco firme.
+- Suba com um pé e fique ereto.
+- Desça.
+- Alterne as pernas.
+
+@ Leg Press
+en: Leg press
+- Sit with your back flat and feet shoulder-width on the platform.
+- Release the safeties.
+- Lower the platform until your knees are near your chest.
+- Push it back up without locking your knees.
+pt: Leg press
+- Sente com as costas apoiadas e os pés na largura dos ombros.
+- Solte as travas.
+- Desça a plataforma até os joelhos chegarem perto do peito.
+- Empurre de volta sem travar os joelhos.
+
+@ Hack Squat
+en: Hack squat machine
+- Stand with your back on the pad and shoulders under the supports.
+- Release the safeties.
+- Squat down until your thighs are about parallel.
+- Push back up.
+pt: Agachamento hack
+- Fique com as costas no apoio e os ombros sob os suportes.
+- Solte as travas.
+- Agache até as coxas ficarem quase paralelas.
+- Empurre de volta.
+
+@ Leg Extensions
+en: Leg extension
+- Sit in the machine with the pad on your lower shins.
+- Hold the handles.
+- Straighten your legs.
+- Lower slowly.
+pt: Cadeira extensora
+- Sente na máquina com o apoio sobre a parte de baixo das canelas.
+- Segure as alças.
+- Estique as pernas.
+- Desça devagar.
+
+@ Smith Machine Squat
+en: Smith machine squat
+- Stand under the Smith bar with it resting on your upper back.
+- Place your feet slightly in front of you.
+- Unlock the bar and squat down.
+- Push back up.
+pt: Agachamento no Smith
+- Fique sob a barra do Smith, apoiada na parte de cima das costas.
+- Coloque os pés um pouco à frente.
+- Destrave a barra e agache.
+- Suba de volta.
+
+@ Squats - With Bands
+en: Band squat
+- Stand on the middle of a band, holding the ends at your shoulders.
+- Feet shoulder-width apart.
+- Squat down with your chest up.
+- Stand back up against the band.
+pt: Agachamento com elástico
+- Pise no meio do elástico e segure as pontas na altura dos ombros.
+- Pés na largura dos ombros.
+- Agache com o peito erguido.
+- Suba contra a resistência do elástico.
+
+@ Freehand Jump Squat
+en: Jump squat
+- Stand with feet shoulder-width apart.
+- Squat down.
+- Jump up as high as you can.
+- Land softly and go straight into the next squat.
+pt: Agachamento com salto
+- Fique com os pés na largura dos ombros.
+- Agache.
+- Salte o mais alto que conseguir.
+- Aterrisse suave e emende o próximo agachamento.
+
+@ Dumbbell Shoulder Press
+en: Dumbbell shoulder press
+- Sit or stand with dumbbells at shoulder height, palms forward.
+- Brace your stomach.
+- Press the weights overhead until your arms are straight.
+- Lower slowly to your shoulders.
+pt: Desenvolvimento com halteres
+- Sente ou fique em pé com os halteres na altura dos ombros, palmas para frente.
+- Contraia o abdômen.
+- Empurre os halteres para cima até esticar os braços.
+- Desça devagar até os ombros.
+
+@ Seated Dumbbell Press
+en: Seated dumbbell press
+- Sit on a bench with back support, dumbbells at your shoulders.
+- Press them overhead.
+- Don't arch your lower back.
+- Lower slowly.
+pt: Desenvolvimento sentado com halteres
+- Sente no banco com encosto, halteres na altura dos ombros.
+- Empurre para cima.
+- Não arqueie a lombar.
+- Desça devagar.
+
+@ Standing Dumbbell Press
+en: Standing dumbbell press
+- Stand with dumbbells at shoulder height.
+- Brace your stomach and glutes.
+- Press the weights overhead.
+- Lower slowly.
+pt: Desenvolvimento em pé com halteres
+- Fique em pé com os halteres na altura dos ombros.
+- Contraia o abdômen e o glúteo.
+- Empurre os halteres para cima.
+- Desça devagar.
+
+@ Arnold Dumbbell Press
+en: Arnold press
+- Sit holding dumbbells in front of your shoulders, palms facing you.
+- Press up while turning your palms forward.
+- Finish with arms straight overhead.
+- Reverse the movement on the way down.
+pt: Desenvolvimento Arnold
+- Sente segurando os halteres à frente dos ombros, palmas para você.
+- Empurre para cima girando as palmas para frente.
+- Termine com os braços esticados acima da cabeça.
+- Faça o caminho inverso na descida.
+
+@ Side Lateral Raise
+en: Lateral raise
+- Stand holding light dumbbells at your sides.
+- Keep a slight bend in your elbows.
+- Raise your arms out to the sides until they reach shoulder height.
+- Lower slowly.
+pt: Elevação lateral
+- Fique em pé com halteres leves ao lado do corpo.
+- Mantenha os cotovelos levemente dobrados.
+- Suba os braços para os lados até a altura dos ombros.
+- Desça devagar.
+
+@ Front Dumbbell Raise
+en: Front raise
+- Stand holding dumbbells in front of your thighs.
+- Keep your arms almost straight.
+- Raise them in front of you to shoulder height.
+- Lower slowly.
+pt: Elevação frontal
+- Fique em pé com os halteres à frente das coxas.
+- Mantenha os braços quase esticados.
+- Suba à frente até a altura dos ombros.
+- Desça devagar.
+
+@ Reverse Flyes
+en: Reverse fly
+- Hinge forward holding light dumbbells, back flat.
+- Let your arms hang with a slight bend in the elbows.
+- Raise your arms out to the sides, squeezing your shoulder blades.
+- Lower slowly.
+pt: Crucifixo inverso
+- Incline o tronco à frente com halteres leves, costas retas.
+- Deixe os braços pendurados, cotovelos levemente dobrados.
+- Abra os braços para os lados, juntando as escápulas.
+- Desça devagar.
+
+@ Barbell Shoulder Press
+en: Seated barbell press
+- Sit on a bench with back support and the bar at your upper chest.
+- Grip it a little wider than your shoulders.
+- Press it overhead until your arms are straight.
+- Lower slowly to your upper chest.
+pt: Desenvolvimento com barra sentado
+- Sente no banco com encosto, barra na parte de cima do peito.
+- Segure um pouco mais aberto que os ombros.
+- Empurre para cima até esticar os braços.
+- Desça devagar até o peito.
+
+@ Standing Military Press
+en: Overhead press
+- Stand with the bar at your upper chest, hands just outside your shoulders.
+- Brace your stomach and glutes.
+- Press the bar straight up, moving your head back out of the way.
+- Lower it back to your chest.
+pt: Desenvolvimento militar em pé
+- Fique em pé com a barra no peito, mãos logo por fora dos ombros.
+- Contraia o abdômen e o glúteo.
+- Empurre a barra para cima, afastando a cabeça do caminho.
+- Desça de volta até o peito.
+
+@ Seated Barbell Military Press
+en: Seated military press
+- Sit upright with the bar at your upper chest.
+- Grip just outside your shoulders.
+- Press it straight overhead.
+- Lower slowly.
+pt: Desenvolvimento militar sentado
+- Sente ereto com a barra na parte de cima do peito.
+- Segure logo por fora dos ombros.
+- Empurre para cima.
+- Desça devagar.
+
+@ Machine Shoulder (Military) Press
+en: Shoulder press machine
+- Adjust the seat so the handles are at shoulder height.
+- Sit with your back on the pad.
+- Press the handles overhead.
+- Lower slowly.
+pt: Desenvolvimento na máquina
+- Ajuste o banco para as alças ficarem na altura dos ombros.
+- Sente com as costas apoiadas.
+- Empurre as alças para cima.
+- Desça devagar.
+
+@ Leverage Shoulder Press
+en: Plate-loaded shoulder press
+- Sit with the handles at shoulder height.
+- Grip them and press overhead.
+- Stop just before your elbows lock.
+- Lower slowly.
+pt: Desenvolvimento articulado
+- Sente com as alças na altura dos ombros.
+- Segure e empurre para cima.
+- Pare antes de travar os cotovelos.
+- Desça devagar.
+
+@ Cable Seated Lateral Raise
+en: Cable lateral raise
+- Sit or stand beside a low pulley, holding the handle with the far hand.
+- Raise your arm out to the side to shoulder height.
+- Keep a slight bend in your elbow.
+- Lower slowly. Switch arms after the set.
+pt: Elevação lateral na polia
+- Fique ao lado da polia baixa, segurando a alça com a mão mais distante.
+- Suba o braço para o lado até a altura do ombro.
+- Mantenha o cotovelo levemente dobrado.
+- Desça devagar. Troque de braço ao fim da série.
+
+@ Cable Rear Delt Fly
+en: Cable rear-delt fly
+- Stand between two pulleys at shoulder height, crossing the cables.
+- Hold the opposite handle in each hand.
+- Pull your arms out to the sides.
+- Return slowly.
+pt: Crucifixo inverso na polia
+- Fique entre duas polias na altura dos ombros, cruzando os cabos.
+- Segure a alça oposta em cada mão.
+- Abra os braços para os lados.
+- Volte devagar.
+
+@ Reverse Machine Flyes
+en: Reverse pec deck
+- Sit facing the pad with the handles in front of you.
+- Hold them with straight arms.
+- Pull your arms back out to the sides.
+- Return slowly.
+pt: Voador invertido
+- Sente de frente para o apoio, com as alças à sua frente.
+- Segure com os braços esticados.
+- Abra os braços para trás.
+- Volte devagar.
+
+@ Face Pull
+en: Face pull
+- Set a rope on a high pulley.
+- Hold the ends with your palms facing in.
+- Pull the rope toward your face, elbows high and out.
+- Return slowly.
+pt: Face pull
+- Prenda a corda na polia alta.
+- Segure as pontas com as palmas viradas para dentro.
+- Puxe a corda em direção ao rosto, cotovelos altos e abertos.
+- Volte devagar.
+
+@ Band Pull Apart
+en: Band pull-apart
+- Hold a band in front of you at shoulder height, arms straight.
+- Pull the band apart until it touches your chest.
+- Squeeze your shoulder blades together.
+- Return slowly.
+pt: Abertura com elástico
+- Segure o elástico à frente, na altura dos ombros, braços esticados.
+- Abra o elástico até encostar no peito.
+- Junte as escápulas.
+- Volte devagar.
+
+@ Shoulder Press - With Bands
+en: Band shoulder press
+- Stand on the middle of a band, holding the ends at your shoulders.
+- Brace your stomach.
+- Press your hands overhead.
+- Lower slowly.
+pt: Desenvolvimento com elástico
+- Pise no meio do elástico e segure as pontas na altura dos ombros.
+- Contraia o abdômen.
+- Empurre as mãos para cima.
+- Desça devagar.
+
+@ Lateral Raise - With Bands
+en: Band lateral raise
+- Stand on the middle of a band, holding an end in each hand.
+- Keep a slight bend in your elbows.
+- Raise your arms out to the sides to shoulder height.
+- Lower slowly.
+pt: Elevação lateral com elástico
+- Pise no meio do elástico e segure uma ponta em cada mão.
+- Mantenha os cotovelos levemente dobrados.
+- Suba os braços para os lados até a altura dos ombros.
+- Desça devagar.
+
+@ External Rotation with Band
+en: Band external rotation
+- Anchor a band at elbow height and stand side-on.
+- Hold it with the far hand, elbow bent at 90° against your side.
+- Rotate your forearm out, away from your body.
+- Return slowly. Switch sides after the set.
+pt: Rotação externa com elástico
+- Prenda o elástico na altura do cotovelo e fique de lado.
+- Segure com a mão mais distante, cotovelo a 90° junto ao corpo.
+- Gire o antebraço para fora.
+- Volte devagar. Troque de lado ao fim da série.
+
+@ Two-Arm Kettlebell Military Press
+en: Double kettlebell press
+- Hold two kettlebells at your shoulders.
+- Brace your stomach and glutes.
+- Press both overhead until your arms are straight.
+- Lower slowly to your shoulders.
+pt: Desenvolvimento com dois kettlebells
+- Segure dois kettlebells na altura dos ombros.
+- Contraia o abdômen e o glúteo.
+- Empurre os dois para cima até esticar os braços.
+- Desça devagar até os ombros.
+
+@ Kettlebell Arnold Press
+en: Kettlebell Arnold press
+- Hold a kettlebell at your shoulder, palm facing you.
+- Press up while turning your palm forward.
+- Finish with your arm straight overhead.
+- Reverse on the way down. Switch arms after the set.
+pt: Desenvolvimento Arnold com kettlebell
+- Segure o kettlebell no ombro, palma virada para você.
+- Empurre para cima girando a palma para frente.
+- Termine com o braço esticado acima da cabeça.
+- Faça o caminho inverso. Troque de braço ao fim da série.
+
+@ Alternating Kettlebell Press
+en: Alternating kettlebell press
+- Hold two kettlebells at your shoulders.
+- Press one overhead.
+- Lower it as you press the other.
+- Keep your body still.
+pt: Desenvolvimento alternado com kettlebell
+- Segure dois kettlebells na altura dos ombros.
+- Empurre um para cima.
+- Desça enquanto empurra o outro.
+- Mantenha o corpo parado.
+
+@ Kettlebell Thruster
+en: Kettlebell thruster
+- Hold two kettlebells at your shoulders.
+- Squat down.
+- Stand up fast and use that drive to press the kettlebells overhead.
+- Lower them to your shoulders as you go into the next squat.
+pt: Thruster com kettlebell
+- Segure dois kettlebells na altura dos ombros.
+- Agache.
+- Suba rápido e use o impulso para empurrar os kettlebells para cima.
+- Traga de volta aos ombros ao descer para o próximo agachamento.
+
+@ Handstand Push-Ups
+en: Handstand push-up
+- Kick up into a handstand against a wall, hands shoulder-width.
+- Lower your head slowly toward the floor.
+- Press back up until your arms are straight.
+- Only try this if you can hold a wall handstand comfortably.
+pt: Flexão em parada de mão
+- Suba em parada de mão encostado na parede, mãos na largura dos ombros.
+- Desça a cabeça devagar em direção ao chão.
+- Empurre de volta até esticar os braços.
+- Só tente se você já sustenta a parada de mão na parede com conforto.
+
+@ Dumbbell Shrug
+en: Dumbbell shrug
+- Stand holding dumbbells at your sides.
+- Lift your shoulders straight up toward your ears.
+- Hold for a second.
+- Lower slowly. Don't roll your shoulders.
+pt: Encolhimento com halteres
+- Fique em pé com os halteres ao lado do corpo.
+- Suba os ombros em direção às orelhas.
+- Segure por um segundo.
+- Desça devagar. Não gire os ombros.
+
+@ Barbell Shrug
+en: Barbell shrug
+- Stand holding a barbell in front of your thighs.
+- Lift your shoulders straight up toward your ears.
+- Hold for a second.
+- Lower slowly.
+pt: Encolhimento com barra
+- Fique em pé com a barra à frente das coxas.
+- Suba os ombros em direção às orelhas.
+- Segure por um segundo.
+- Desça devagar.
+
+@ Bench Dips
+en: Bench dip
+- Sit on the edge of a bench or chair, hands beside your hips.
+- Slide your hips off the edge with your legs out in front.
+- Bend your elbows to lower your body.
+- Push back up. Bend your knees to make it easier.
+pt: Mergulho no banco
+- Sente na beira de um banco ou cadeira, mãos ao lado do quadril.
+- Tire o quadril do banco, com as pernas à frente.
+- Dobre os cotovelos para descer o corpo.
+- Empurre de volta. Dobre os joelhos para facilitar.
+
+@ Dips - Triceps Version
+en: Parallel bar dip
+- Support yourself on parallel bars with straight arms.
+- Keep your body upright.
+- Bend your elbows to lower until your upper arms are about parallel to the floor.
+- Push back up.
+pt: Paralelas
+- Apoie-se nas barras paralelas com os braços esticados.
+- Mantenha o tronco ereto.
+- Dobre os cotovelos e desça até os braços ficarem quase paralelos ao chão.
+- Empurre de volta.
+
+@ Push-Ups - Close Triceps Position
+en: Close-grip push-up
+- Start in a push-up position with your hands close together under your chest.
+- Keep your elbows close to your sides.
+- Lower your chest to your hands.
+- Push back up.
+pt: Flexão fechada
+- Comece na posição de flexão com as mãos juntas abaixo do peito.
+- Mantenha os cotovelos junto ao corpo.
+- Desça o peito até as mãos.
+- Empurre de volta.
+
+@ Incline Push-Up Close-Grip
+en: Incline close-grip push-up
+- Place your hands close together on a bench or table edge.
+- Walk your feet back until your body is straight.
+- Lower your chest, elbows close to your sides.
+- Push back up.
+pt: Flexão inclinada fechada
+- Apoie as mãos juntas num banco ou mesa.
+- Afaste os pés até o corpo ficar reto.
+- Desça o peito com os cotovelos junto ao corpo.
+- Empurre de volta.
+
+@ Standing Towel Triceps Extension
+en: Towel triceps extension
+- Hold a towel behind your back: one hand behind your head, the other at your lower back.
+- Pull down with the lower hand to create resistance.
+- Straighten the top arm overhead against the pull.
+- Bend it back slowly. Switch arms after the set.
+pt: Tríceps com toalha
+- Segure uma toalha nas costas: uma mão atrás da cabeça e a outra na lombar.
+- Puxe para baixo com a mão de baixo, criando resistência.
+- Estique o braço de cima contra a resistência.
+- Dobre devagar. Troque de braço ao fim da série.
+
+@ Tricep Dumbbell Kickback
+en: Triceps kickback
+- Hinge forward with a dumbbell in one hand, upper arm by your side.
+- Keep your upper arm still.
+- Straighten your elbow to push the weight back.
+- Lower slowly. Switch arms after the set.
+pt: Tríceps coice
+- Incline o tronco à frente com um halter na mão, braço junto ao corpo.
+- Mantenha o braço parado.
+- Estique o cotovelo, levando o halter para trás.
+- Volte devagar. Troque de braço ao fim da série.
+
+@ Standing Dumbbell Triceps Extension
+en: Overhead dumbbell extension
+- Hold one dumbbell overhead with both hands.
+- Keep your elbows pointing up.
+- Lower the weight behind your head.
+- Straighten your arms to lift it back up.
+pt: Tríceps francês com halter
+- Segure um halter acima da cabeça com as duas mãos.
+- Mantenha os cotovelos apontando para cima.
+- Desça o halter atrás da cabeça.
+- Estique os braços para subir.
+
+@ Lying Dumbbell Tricep Extension
+en: Lying dumbbell extension
+- Lie on a bench with dumbbells above your chest, palms facing.
+- Keep your upper arms still.
+- Bend your elbows to lower the weights beside your head.
+- Straighten your arms.
+pt: Tríceps testa com halteres
+- Deite no banco com os halteres acima do peito, palmas frente a frente.
+- Mantenha os braços parados.
+- Dobre os cotovelos, descendo os halteres ao lado da cabeça.
+- Estique os braços.
+
+@ Seated Triceps Press
+en: Seated overhead extension
+- Sit on a bench with back support, holding a dumbbell overhead with both hands.
+- Lower it behind your head.
+- Keep your elbows close to your head.
+- Straighten your arms.
+pt: Tríceps francês sentado
+- Sente no banco com encosto, segurando um halter acima da cabeça com as duas mãos.
+- Desça atrás da cabeça.
+- Mantenha os cotovelos perto da cabeça.
+- Estique os braços.
+
+@ Close-Grip Dumbbell Press
+en: Close-grip dumbbell press
+- Lie on a bench holding dumbbells together over your chest, palms facing.
+- Keep the dumbbells touching.
+- Lower them to your chest, elbows close to your sides.
+- Press back up.
+pt: Supino fechado com halteres
+- Deite no banco com os halteres juntos acima do peito, palmas frente a frente.
+- Mantenha os halteres encostados.
+- Desça até o peito, cotovelos junto ao corpo.
+- Empurre de volta.
+
+@ Close-Grip Barbell Bench Press
+en: Close-grip bench press
+- Lie on the bench and grip the bar shoulder-width.
+- Lower it to your lower chest, elbows close to your sides.
+- Press it back up.
+- Keep your wrists straight.
+pt: Supino fechado com barra
+- Deite no banco e segure a barra na largura dos ombros.
+- Desça até a parte de baixo do peito, cotovelos junto ao corpo.
+- Empurre de volta.
+- Mantenha os punhos retos.
+
+@ EZ-Bar Skullcrusher
+en: EZ-bar skull crusher
+- Lie on a bench holding an EZ bar above your chest.
+- Keep your upper arms still.
+- Bend your elbows to lower the bar toward your forehead.
+- Straighten your arms.
+pt: Tríceps testa com barra W
+- Deite no banco segurando a barra W acima do peito.
+- Mantenha os braços parados.
+- Dobre os cotovelos, levando a barra em direção à testa.
+- Estique os braços.
+
+@ Lying Triceps Press
+en: Lying triceps press
+- Lie on a bench holding a barbell above your chest, hands close.
+- Lower the bar toward your forehead by bending your elbows.
+- Keep your elbows pointing up.
+- Straighten your arms.
+pt: Tríceps testa com barra
+- Deite no banco segurando a barra acima do peito, mãos próximas.
+- Dobre os cotovelos, levando a barra em direção à testa.
+- Mantenha os cotovelos apontando para cima.
+- Estique os braços.
+
+@ Triceps Pushdown
+en: Triceps pushdown
+- Stand facing a high pulley with a straight bar.
+- Keep your elbows at your sides.
+- Push the bar down until your arms are straight.
+- Let it rise slowly to chest height.
+pt: Tríceps pulley
+- Fique de frente para a polia alta com a barra reta.
+- Mantenha os cotovelos junto ao corpo.
+- Empurre a barra para baixo até esticar os braços.
+- Deixe subir devagar até a altura do peito.
+
+@ Triceps Pushdown - Rope Attachment
+en: Rope pushdown
+- Stand facing a high pulley holding a rope.
+- Keep your elbows at your sides.
+- Push down and spread the rope ends apart at the bottom.
+- Let it rise slowly.
+pt: Tríceps na corda
+- Fique de frente para a polia alta segurando a corda.
+- Mantenha os cotovelos junto ao corpo.
+- Empurre para baixo e abra as pontas da corda no final.
+- Deixe subir devagar.
+
+@ Triceps Overhead Extension with Rope
+en: Overhead rope extension
+- Face away from a pulley, holding a rope behind your head.
+- Step forward and lean slightly.
+- Straighten your arms forward overhead.
+- Let the rope come back slowly.
+pt: Tríceps francês na polia
+- Fique de costas para a polia, segurando a corda atrás da cabeça.
+- Dê um passo à frente e incline um pouco o tronco.
+- Estique os braços à frente, acima da cabeça.
+- Deixe a corda voltar devagar.
+
+@ Band Skull Crusher
+en: Band skull crusher
+- Anchor a band low behind your head and lie on a bench.
+- Hold the band with elbows pointing up and bent.
+- Straighten your arms up toward the ceiling.
+- Bend your elbows slowly back.
+pt: Tríceps testa com elástico
+- Prenda o elástico embaixo, atrás da cabeça, e deite no banco.
+- Segure com os cotovelos apontando para cima e dobrados.
+- Estique os braços em direção ao teto.
+- Dobre os cotovelos devagar.
+
+@ Dip Machine
+en: Dip machine
+- Sit in the machine and grip the handles beside you.
+- Keep your elbows close to your body.
+- Push the handles down until your arms are straight.
+- Return slowly.
+pt: Mergulho na máquina
+- Sente na máquina e segure as alças ao lado do corpo.
+- Mantenha os cotovelos junto ao corpo.
+- Empurre as alças para baixo até esticar os braços.
+- Volte devagar.

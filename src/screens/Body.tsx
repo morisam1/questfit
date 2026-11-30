@@ -1,8 +1,9 @@
 import { useState } from 'preact/hooks';
 import { exportData, fromKey, level, profile, resetAll, streak, today, totalXp, xpHistory, logs } from '../lib/store';
-import { editing, fmt } from '../ui';
+import { editing } from '../ui';
 import { themePref, type ThemePref } from '../lib/theme';
-import { Results } from './Wizard';
+import { fmt, locale, t } from '../lib/i18n';
+import { LangSwitch, Results } from './Wizard';
 
 export function Body() {
   const p = profile.value!;
@@ -23,47 +24,52 @@ export function Body() {
   return (
     <>
       <header class="hero" style={{ paddingBottom: 14 }}>
-        <h1 class="h1">{p.name ? `${p.name}'s body` : 'Your body'}</h1>
-        <p class="small muted" style={{ margin: '6px 0 0' }}>{p.age} years, {p.heightCm} cm, {p.weightKg} kg</p>
+        <h1 class="h1">{t('body.title', p.name)}</h1>
+        <p class="small muted" style={{ margin: '6px 0 0' }}>{t('body.sub', p.age, p.heightCm, fmt(p.weightKg, p.weightKg % 1 ? 1 : 0))}</p>
       </header>
 
       <Results p={p} />
 
       <section class="section">
-        <div class="section-head"><h2 class="h3">Last 14 days</h2><span class="small muted">XP per day</span></div>
-        <div class="chart" role="img" aria-label="XP earned per day over the last 14 days">
+        <div class="section-head"><h2 class="h3">{t('hist.title')}</h2><span class="small muted">{t('hist.unit')}</span></div>
+        <div class="chart" role="img" aria-label={t('hist.aria')}>
           {hist.map((h) => (
             <div key={h.k} class={`col ${h.xp === 0 ? 'zero' : ''} ${h.k === today.value ? 'today' : ''}`} title={`${h.k}: ${h.xp} XP`}>
               <i style={{ height: `${(h.xp / max) * 100}%` }} />
-              <span>{fromKey(h.k).toLocaleDateString('en-US', { weekday: 'narrow' })}</span>
+              <span>{fromKey(h.k).toLocaleDateString(locale(), { weekday: 'narrow' }).toUpperCase()}</span>
             </div>
           ))}
         </div>
         <div class="stats" style={{ marginTop: 10 }}>
-          <div class="stat"><div class="k">Level</div><div class="v">{level.value.n}</div><div class="s">{fmt(totalXp.value)} XP total</div></div>
-          <div class="stat"><div class="k">Active days</div><div class="v">{daysActive}</div><div class="s">Current streak {streak.value}</div></div>
+          <div class="stat"><div class="k">{t('stat.level')}</div><div class="v">{level.value.n}</div><div class="s">{t('stat.totalXp', fmt(totalXp.value))}</div></div>
+          <div class="stat"><div class="k">{t('stat.activeDays')}</div><div class="v">{daysActive}</div><div class="s">{t('stat.streak', streak.value)}</div></div>
         </div>
       </section>
 
       <section class="section">
-        <div class="section-head"><h2 class="h3">Appearance</h2><span class="small muted">System follows your phone</span></div>
-        <div class="seg three" role="radiogroup" aria-label="Theme">
-          {([['system', 'System'], ['light', 'Light'], ['dark', 'Dark']] as [ThemePref, string][]).map(([v, label]) => (
+        <div class="section-head"><h2 class="h3">{t('language')}</h2></div>
+        <LangSwitch />
+      </section>
+
+      <section class="section">
+        <div class="section-head"><h2 class="h3">{t('appearance')}</h2><span class="small muted">{t('appearance.hint')}</span></div>
+        <div class="seg three" role="radiogroup" aria-label={t('appearance')}>
+          {(['system', 'light', 'dark'] as ThemePref[]).map((v) => (
             <button key={v} role="radio" aria-checked={themePref.value === v} class={themePref.value === v ? 'on' : ''}
-              onClick={() => (themePref.value = v)}>{label}</button>
+              onClick={() => (themePref.value = v)}>{t(`theme.${v}`)}</button>
           ))}
         </div>
       </section>
 
       <section class="section">
         <div class="list">
-          <button onClick={() => (editing.value = true)}>Update my answers<span class="muted small">Weight, goal, days</span></button>
-          <button onClick={download}>Export my data<span class="muted small">JSON file</span></button>
+          <button onClick={() => (editing.value = true)}>{t('edit.cta')}<span class="muted small">{t('edit.hint')}</span></button>
+          <button onClick={download}>{t('export.cta')}<span class="muted small">{t('export.hint')}</span></button>
           {!confirm
-            ? <button class="danger" onClick={() => setConfirm(true)}>Reset everything</button>
-            : <button class="danger" onClick={() => { resetAll(); setConfirm(false); }}>Tap again to delete all XP and answers</button>}
+            ? <button class="danger" onClick={() => setConfirm(true)}>{t('reset.cta')}</button>
+            : <button class="danger" onClick={() => { resetAll(); setConfirm(false); }}>{t('reset.confirm')}</button>}
         </div>
-        <p class="fine">Questfit works offline and keeps everything on this device. Exercise data from free-exercise-db (public domain).</p>
+        <p class="fine">{t('body.footer')}</p>
       </section>
     </>
   );
