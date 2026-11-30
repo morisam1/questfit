@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks';
 import { exportData, fromKey, level, profile, resetAll, streak, today, totalXp, xpHistory, logs } from '../lib/store';
 import { editing, fmt } from '../ui';
+import { themePref, type ThemePref } from '../lib/theme';
 import { Results } from './Wizard';
 
 export function Body() {
@@ -41,6 +42,16 @@ export function Body() {
         <div class="stats" style={{ marginTop: 10 }}>
           <div class="stat"><div class="k">Level</div><div class="v">{level.value.n}</div><div class="s">{fmt(totalXp.value)} XP total</div></div>
           <div class="stat"><div class="k">Active days</div><div class="v">{daysActive}</div><div class="s">Current streak {streak.value}</div></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head"><h2 class="h3">Appearance</h2><span class="small muted">System follows your phone</span></div>
+        <div class="seg three" role="radiogroup" aria-label="Theme">
+          {([['system', 'System'], ['light', 'Light'], ['dark', 'Dark']] as [ThemePref, string][]).map(([v, label]) => (
+            <button key={v} role="radio" aria-checked={themePref.value === v} class={themePref.value === v ? 'on' : ''}
+              onClick={() => (themePref.value = v)}>{label}</button>
+          ))}
         </div>
       </section>
 

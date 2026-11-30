@@ -7,6 +7,7 @@ into a weekly training plan plus daily quests with XP, levels, streaks and boost
 - **Data:** [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (public domain), slimmed to 716 exercises
   and bundled into the app. Photos are converted to small WebP files in `public/ex/`.
 - **Storage:** `localStorage` only. No account and no server.
+- **Themes:** light and dark, following the OS by default (Body › Appearance to override). Colors are CSS tokens in `src/styles.css`; the dark set lives under `:root[data-theme="dark"]`.
 
 ## Run
 
